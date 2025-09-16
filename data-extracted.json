@@ -1,0 +1,9770 @@
+{
+  "meta": {
+    "source_file": "digimons.xlsx",
+    "sheet": "Digimon",
+    "generated_at": "2025-09-16T01:38:02.135Z"
+  },
+  "digimons": [
+    {
+      "name": "Kuramon",
+      "number": "1",
+      "stage": "I",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Pagumon",
+        "Tsumemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1629.jpg"
+      ],
+      "evolvesFrom": []
+    },
+    {
+      "name": "Choromon",
+      "number": "2",
+      "stage": "I",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Caprimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1241.jpg"
+      ],
+      "evolvesFrom": []
+    },
+    {
+      "name": "Dodomon",
+      "number": "3",
+      "stage": "I",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Wanyamon",
+        "Dorimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1316.jpg"
+      ],
+      "evolvesFrom": []
+    },
+    {
+      "name": "Bubbmon",
+      "number": "4",
+      "stage": "I",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Mochimon",
+        "Pyocomon",
+        "Tanemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1387.jpg"
+      ],
+      "evolvesFrom": []
+    },
+    {
+      "name": "Punimon",
+      "number": "5",
+      "stage": "I",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Tunomon",
+        "Nyaromon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1437.jpg"
+      ],
+      "evolvesFrom": []
+    },
+    {
+      "name": "Botamon",
+      "number": "6",
+      "stage": "I",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Koromon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1317.jpg"
+      ],
+      "evolvesFrom": []
+    },
+    {
+      "name": "Poyomon",
+      "number": "7",
+      "stage": "I",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Pukamon",
+        "Tokomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1320.jpg"
+      ],
+      "evolvesFrom": []
+    },
+    {
+      "name": "Caprimon",
+      "number": "8",
+      "stage": "II",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Hagurumon",
+        "Kokuwamon",
+        "Toy Agumon",
+        "Solarmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1242.jpg"
+      ],
+      "evolvesFrom": [
+        "Choromon"
+      ]
+    },
+    {
+      "name": "Koromon",
+      "number": "9",
+      "stage": "II",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Agumon",
+        "Guilmon",
+        "Dracomon",
+        "Kotemon",
+        "Betamon",
+        "Sh",
+        "tmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1322.jpg"
+      ],
+      "evolvesFrom": [
+        "Botamon"
+      ]
+    },
+    {
+      "name": "Tanemon",
+      "number": "10",
+      "stage": "II",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Funbeemon",
+        "Lalamon",
+        "Palmon",
+        "Mushmon",
+        "Floramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1512.jpg"
+      ],
+      "evolvesFrom": [
+        "Bubbmon"
+      ]
+    },
+    {
+      "name": "Tunomon",
+      "number": "11",
+      "stage": "II",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Goburimon",
+        "V-Mon",
+        "Gabumon",
+        "Ryudamon",
+        "Elecmon",
+        "Zubamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1438.jpg"
+      ],
+      "evolvesFrom": [
+        "Punimon"
+      ]
+    },
+    {
+      "name": "Tsumemon",
+      "number": "12",
+      "stage": "II",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Dracumon",
+        "Shamamon",
+        "Keramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1631.jpg"
+      ],
+      "evolvesFrom": [
+        "Kuramon"
+      ]
+    },
+    {
+      "name": "Tokomon",
+      "number": "13",
+      "stage": "II",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Patamon",
+        "Coronamon",
+        "Terriermon",
+        "Armadimon",
+        "Lucemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1325.jpg"
+      ],
+      "evolvesFrom": [
+        "Poyomon"
+      ]
+    },
+    {
+      "name": "Dorimon",
+      "number": "14",
+      "stage": "II",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Dorumon",
+        "Monodramon",
+        "Snow Goburimon",
+        "Lopmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1466.jpg"
+      ],
+      "evolvesFrom": [
+        "Dodomon"
+      ]
+    },
+    {
+      "name": "Nyaromon",
+      "number": "15",
+      "stage": "II",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Lunamon",
+        "Kudamon",
+        "Plotmon",
+        "Hackmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1515.jpg"
+      ],
+      "evolvesFrom": [
+        "Punimon"
+      ]
+    },
+    {
+      "name": "Pagumon",
+      "number": "16",
+      "stage": "II",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Impmon",
+        "Pico Devimon",
+        "Gazimon",
+        "Otamamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1567.jpg"
+      ],
+      "evolvesFrom": [
+        "Kuramon"
+      ]
+    },
+    {
+      "name": "Pyocomon",
+      "number": "17",
+      "stage": "II",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Piyomon",
+        "Penmon",
+        "Falcomon",
+        "Hawkmon",
+        "Hyokomon",
+        "Muchomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1510.jpg"
+      ],
+      "evolvesFrom": [
+        "Bubbmon"
+      ]
+    },
+    {
+      "name": "Pukamon",
+      "number": "18",
+      "stage": "II",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Kamemon",
+        "Ganimon",
+        "Gomamon",
+        "Gizamon",
+        "Shakomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1514.jpg"
+      ],
+      "evolvesFrom": [
+        "Poyomon"
+      ]
+    },
+    {
+      "name": "Mochimon",
+      "number": "19",
+      "stage": "II",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Tyumon",
+        "Tentomon",
+        "Wormmon",
+        "Gottsumon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1388.jpg"
+      ],
+      "evolvesFrom": [
+        "Bubbmon"
+      ]
+    },
+    {
+      "name": "Wanyamon",
+      "number": "20",
+      "stage": "II",
+      "attribute": "None",
+      "image_url": "",
+      "evolvesTo": [
+        "Gaomon",
+        "Bakumon",
+        "Bearmon",
+        "Renamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1321.jpg"
+      ],
+      "evolvesFrom": [
+        "Dodomon"
+      ]
+    },
+    {
+      "name": "Agumon",
+      "number": "21",
+      "stage": "III",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Raptordramon",
+        "Geo Greymon",
+        "Numemon",
+        "Greymon",
+        "Coredramon (Green)",
+        "Agumon -Yuki No Kizuna-",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1050.jpg"
+      ],
+      "evolvesFrom": [
+        "Koromon"
+      ]
+    },
+    {
+      "name": "Kudamon",
+      "number": "22",
+      "stage": "III",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Airdramon",
+        "Reppamon",
+        "Angemon",
+        "Ginryumon",
+        "Wolfmon",
+        "Sorcerimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1053.jpg"
+      ],
+      "evolvesFrom": [
+        "Nyaromon"
+      ]
+    },
+    {
+      "name": "Gomamon",
+      "number": "23",
+      "stage": "III",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Mojyamon",
+        "Ikkakumon",
+        "Yukidarumon",
+        "Hy",
+        "gamon",
+        "Ice Devimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1343.jpg"
+      ],
+      "evolvesFrom": [
+        "Pukamon"
+      ]
+    },
+    {
+      "name": "Coronamon",
+      "number": "24",
+      "stage": "III",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Firamon",
+        "Meramon",
+        "Growmon",
+        "Bao Hackmon",
+        "Birdramon",
+        "Agnimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1136.jpg"
+      ],
+      "evolvesFrom": [
+        "Tokomon"
+      ]
+    },
+    {
+      "name": "Zubamon",
+      "number": "25",
+      "stage": "III",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Musyamon",
+        "Buraimon",
+        "Tankmon",
+        "Zubaeagermon",
+        "Ankylomon",
+        "Guardromon (Gold)",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1697.jpg"
+      ],
+      "evolvesFrom": [
+        "Tunomon"
+      ]
+    },
+    {
+      "name": "Solarmon",
+      "number": "26",
+      "stage": "III",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Starmon",
+        "Gold Numemon",
+        "Meramon",
+        "Guardromon (Gold)",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1728.jpg"
+      ],
+      "evolvesFrom": [
+        "Caprimon"
+      ]
+    },
+    {
+      "name": "Terriermon",
+      "number": "27",
+      "stage": "III",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Mojyamon",
+        "Lekismon",
+        "Gawappamon",
+        "Gargomon",
+        "Rapidmon Armor",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1701.jpg"
+      ],
+      "evolvesFrom": [
+        "Tokomon"
+      ]
+    },
+    {
+      "name": "Tentomon",
+      "number": "28",
+      "stage": "III",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Kabuterimon",
+        "Sunflowmon",
+        "Kuwagamon",
+        "Waspmon",
+        "Snimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1303.jpg"
+      ],
+      "evolvesFrom": [
+        "Mochimon"
+      ]
+    },
+    {
+      "name": "Toy Agumon",
+      "number": "29",
+      "stage": "III",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Blimpmon",
+        "Revolmon",
+        "Raremon",
+        "Tankmon",
+        "Gargomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1708.jpg"
+      ],
+      "evolvesFrom": [
+        "Caprimon"
+      ]
+    },
+    {
+      "name": "Bakumon",
+      "number": "30",
+      "stage": "III",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Meramon",
+        "Garurumon",
+        "Bakemon",
+        "Unimon",
+        "Kyubimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1231.jpg"
+      ],
+      "evolvesFrom": [
+        "Wanyamon"
+      ]
+    },
+    {
+      "name": "Hyokomon",
+      "number": "31",
+      "stage": "III",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Peckmon",
+        "Birdramon",
+        "Dinohumon",
+        "Buraimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1573.jpg"
+      ],
+      "evolvesFrom": [
+        "Pyocomon"
+      ]
+    },
+    {
+      "name": "Piyomon",
+      "number": "32",
+      "stage": "III",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Aquilamon",
+        "Birdramon",
+        "Unimon",
+        "Wizarmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1307.jpg"
+      ],
+      "evolvesFrom": [
+        "Pyocomon"
+      ]
+    },
+    {
+      "name": "Falcomon",
+      "number": "33",
+      "stage": "III",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Peckmon",
+        "Ginryumon",
+        "Kiwimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1705.jpg"
+      ],
+      "evolvesFrom": [
+        "Pyocomon"
+      ]
+    },
+    {
+      "name": "Plotmon",
+      "number": "34",
+      "stage": "III",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Tailmon",
+        "Sangl",
+        "pmon",
+        "Dobermon",
+        "Ikkakumon",
+        "V-Dramon",
+        "Drimogemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1361.jpg"
+      ],
+      "evolvesFrom": [
+        "Nyaromon"
+      ]
+    },
+    {
+      "name": "Bearmon",
+      "number": "35",
+      "stage": "III",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Gryzmon",
+        "Gaogamon",
+        "Mojyamon",
+        "Leomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1234.jpg"
+      ],
+      "evolvesFrom": [
+        "Wanyamon"
+      ]
+    },
+    {
+      "name": "Penmon",
+      "number": "36",
+      "stage": "III",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Peckmon",
+        "Buraimon",
+        "Kiwimon",
+        "Aquilamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1622.jpg"
+      ],
+      "evolvesFrom": [
+        "Pyocomon"
+      ]
+    },
+    {
+      "name": "Monodramon",
+      "number": "37",
+      "stage": "III",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Strikedramon",
+        "Raptordramon",
+        "Deltamon",
+        "Chrysalimon",
+        "Cyclomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1458.jpg"
+      ],
+      "evolvesFrom": [
+        "Dorimon"
+      ]
+    },
+    {
+      "name": "Ryudamon",
+      "number": "38",
+      "stage": "III",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Reppamon",
+        "Coelamon",
+        "Ginryumon",
+        "Greymon",
+        "Monochromon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1190.jpg"
+      ],
+      "evolvesFrom": [
+        "Tunomon"
+      ]
+    },
+    {
+      "name": "Lucemon",
+      "number": "39",
+      "stage": "III",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Lucemon: Falldown Mode",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1390.jpg"
+      ],
+      "evolvesFrom": [
+        "Tokomon"
+      ]
+    },
+    {
+      "name": "Elecmon",
+      "number": "40",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Aegiomon",
+        "Seadramon",
+        "Unimon",
+        "Kuwagamon",
+        "Gekomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1564.jpg"
+      ],
+      "evolvesFrom": [
+        "Tunomon"
+      ]
+    },
+    {
+      "name": "Gaomon",
+      "number": "41",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Strikedramon",
+        "Gaogamon",
+        "Leomon",
+        "Nanimon",
+        "Turuiemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1055.jpg"
+      ],
+      "evolvesFrom": [
+        "Wanyamon"
+      ]
+    },
+    {
+      "name": "Ganimon",
+      "number": "42",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Gawappamon",
+        "Octmon",
+        "Shellmon",
+        "Raremon",
+        "Snimon",
+        "Coelamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1103.jpg"
+      ],
+      "evolvesFrom": [
+        "Pukamon"
+      ]
+    },
+    {
+      "name": "Gabumon",
+      "number": "43",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Garurumon",
+        "Ikkakumon",
+        "Drimogemon",
+        "Kyubimon",
+        "Geremon",
+        "Gabumon -Yujo No Kizuna-",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1151.jpg"
+      ],
+      "evolvesFrom": [
+        "Tunomon"
+      ]
+    },
+    {
+      "name": "Kamemon",
+      "number": "44",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Gawappamon",
+        "Octmon",
+        "Shellmon",
+        "Karatuki Numemon",
+        "Dinohumon",
+        "Sorcerimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1052.jpg"
+      ],
+      "evolvesFrom": [
+        "Pukamon"
+      ]
+    },
+    {
+      "name": "Kokuwamon",
+      "number": "45",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Centalmon",
+        "Kuwagamon",
+        "Clockmon",
+        "Waspmon",
+        "Mechanorimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1609.jpg"
+      ],
+      "evolvesFrom": [
+        "Caprimon"
+      ]
+    },
+    {
+      "name": "Gottsumon",
+      "number": "46",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Starmon",
+        "Guardromon",
+        "Golemon",
+        "Monochromon",
+        "Icemon",
+        "Tuchidarumon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1595.jpg"
+      ],
+      "evolvesFrom": [
+        "Mochimon"
+      ]
+    },
+    {
+      "name": "Kotemon",
+      "number": "47",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Turuiemon",
+        "Musyamon",
+        "Revolmon",
+        "Dinohumon",
+        "Coredramon (Blue)",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1219.jpg"
+      ],
+      "evolvesFrom": [
+        "Koromon"
+      ]
+    },
+    {
+      "name": "Shoutmon",
+      "number": "48",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Omega Sh",
+        "tmon",
+        "Zubaeagermon",
+        "Gargomon",
+        "Guardromon (Gold)",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1682.jpg"
+      ],
+      "evolvesFrom": []
+    },
+    {
+      "name": "Dracomon",
+      "number": "49",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Coredramon (Green)",
+        "Coredramon (Blue)",
+        "Deltamon",
+        "V-Dramon",
+        "Seadramon",
+        "Tyranomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1208.jpg"
+      ],
+      "evolvesFrom": [
+        "Koromon"
+      ]
+    },
+    {
+      "name": "Dorumon",
+      "number": "50",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Raptordramon",
+        "Airdramon",
+        "Sangl",
+        "pmon",
+        "Xv-Mon",
+        "Drimogemon",
+        "Dorugamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1112.jpg"
+      ],
+      "evolvesFrom": [
+        "Dorimon"
+      ]
+    },
+    {
+      "name": "Patamon",
+      "number": "51",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Angemon",
+        "Pegasmon",
+        "Unimon",
+        "Centalmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1096.jpg"
+      ],
+      "evolvesFrom": [
+        "Tokomon"
+      ]
+    },
+    {
+      "name": "Hackmon",
+      "number": "52",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Tailmon",
+        "Geo Greymon",
+        "Growmon",
+        "Bao Hackmon",
+        "Greymon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1687.jpg"
+      ],
+      "evolvesFrom": [
+        "Nyaromon"
+      ]
+    },
+    {
+      "name": "Palmon",
+      "number": "53",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Mojyamon",
+        "Vegimon",
+        "Togemon",
+        "Woodmon",
+        "Chrysalimon",
+        "Platinum Scumon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1348.jpg"
+      ],
+      "evolvesFrom": [
+        "Tanemon"
+      ]
+    },
+    {
+      "name": "Floramon",
+      "number": "54",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Vegimon",
+        "Togemon",
+        "Woodmon",
+        "Sunflowmon",
+        "Kiwimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1611.jpg"
+      ],
+      "evolvesFrom": [
+        "Tanemon"
+      ]
+    },
+    {
+      "name": "Muchomon",
+      "number": "55",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Airdramon",
+        "Peckmon",
+        "Birdramon",
+        "Fugamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1623.jpg"
+      ],
+      "evolvesFrom": [
+        "Pyocomon"
+      ]
+    },
+    {
+      "name": "Lalamon",
+      "number": "56",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Sunflowmon",
+        "Togemon",
+        "Revolmon",
+        "Tuchidarumon",
+        "Turuiemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1056.jpg"
+      ],
+      "evolvesFrom": [
+        "Tanemon"
+      ]
+    },
+    {
+      "name": "Lunamon",
+      "number": "57",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Lekismon",
+        "Garurumon",
+        "Yukidarumon",
+        "Hy",
+        "gamon",
+        "Sorcerimon",
+        "Icemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1002.jpg"
+      ],
+      "evolvesFrom": [
+        "Nyaromon"
+      ]
+    },
+    {
+      "name": "Renamon",
+      "number": "58",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Lekismon",
+        "Sunflowmon",
+        "Reppamon",
+        "Kyubimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1391.jpg"
+      ],
+      "evolvesFrom": [
+        "Wanyamon"
+      ]
+    },
+    {
+      "name": "Lopmon",
+      "number": "59",
+      "stage": "III",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Gryzmon",
+        "Minotaurmon",
+        "Leomon",
+        "Turuiemon",
+        "Wendimon",
+        "Tuchidarumon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1750.jpg"
+      ],
+      "evolvesFrom": [
+        "Dorimon"
+      ]
+    },
+    {
+      "name": "Impmon",
+      "number": "60",
+      "stage": "III",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Bakemon",
+        "Wizarmon",
+        "Clockmon",
+        "Sangl",
+        "pmon",
+        "Devimon",
+        "Witchmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1081.jpg"
+      ],
+      "evolvesFrom": [
+        "Pagumon"
+      ]
+    },
+    {
+      "name": "Otamamon",
+      "number": "61",
+      "stage": "III",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Seadramon",
+        "Numemon",
+        "Gekomon",
+        "Karatuki Numemon",
+        "Platinum Scumon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1582.jpg"
+      ],
+      "evolvesFrom": [
+        "Pagumon"
+      ]
+    },
+    {
+      "name": "Gazimon",
+      "number": "62",
+      "stage": "III",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Sangl",
+        "pmon",
+        "Black Tailmon",
+        "Gaogamon",
+        "Bao Hackmon",
+        "Dobermon",
+        "Dorugamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1569.jpg"
+      ],
+      "evolvesFrom": [
+        "Pagumon"
+      ]
+    },
+    {
+      "name": "Gizamon",
+      "number": "63",
+      "stage": "III",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Cyclomon",
+        "Flymon",
+        "Zubaeagermon",
+        "Ankylomon",
+        "Geremon",
+        "Ranamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1594.jpg"
+      ],
+      "evolvesFrom": [
+        "Pukamon"
+      ]
+    },
+    {
+      "name": "Guilmon",
+      "number": "64",
+      "stage": "III",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Geo Greymon",
+        "Growmon",
+        "Xv-Mon",
+        "Tyranomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1090.jpg"
+      ],
+      "evolvesFrom": [
+        "Koromon"
+      ]
+    },
+    {
+      "name": "Goburimon",
+      "number": "65",
+      "stage": "III",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Golemon",
+        "Wendimon",
+        "Deltamon",
+        "Tuskmon",
+        "Orgemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1111.jpg"
+      ],
+      "evolvesFrom": [
+        "Tunomon"
+      ]
+    },
+    {
+      "name": "Shamamon",
+      "number": "66",
+      "stage": "III",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Minotaurmon",
+        "Musyamon",
+        "Fugamon",
+        "Witchmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1577.jpg"
+      ],
+      "evolvesFrom": [
+        "Tsumemon"
+      ]
+    },
+    {
+      "name": "Shakomon",
+      "number": "67",
+      "stage": "III",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Coelamon",
+        "Shellmon",
+        "Karatuki Numemon",
+        "Octmon",
+        "Raremon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1709.jpg"
+      ],
+      "evolvesFrom": [
+        "Pukamon"
+      ]
+    },
+    {
+      "name": "Snow Goburimon",
+      "number": "68",
+      "stage": "III",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Tailmon",
+        "Monochromon",
+        "Yukidarumon",
+        "Hy",
+        "gamon",
+        "Ice Devimon",
+        "Icemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1578.jpg"
+      ],
+      "evolvesFrom": [
+        "Dorimon"
+      ]
+    },
+    {
+      "name": "Tyumon",
+      "number": "69",
+      "stage": "III",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Black Tailmon",
+        "Scumon",
+        "Tailmon",
+        "Gekomon",
+        "Geremon",
+        "Platinum Scumon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1020.jpg"
+      ],
+      "evolvesFrom": [
+        "Mochimon"
+      ]
+    },
+    {
+      "name": "Dracumon",
+      "number": "70",
+      "stage": "III",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Sangl",
+        "pmon",
+        "Scumon",
+        "Wizarmon",
+        "Starmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1457.jpg"
+      ],
+      "evolvesFrom": [
+        "Tsumemon"
+      ]
+    },
+    {
+      "name": "Hagurumon",
+      "number": "71",
+      "stage": "III",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Clockmon",
+        "Mechanorimon",
+        "Tankmon",
+        "Guardromon",
+        "Blimpmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1009.jpg"
+      ],
+      "evolvesFrom": [
+        "Caprimon"
+      ]
+    },
+    {
+      "name": "Pico Devimon",
+      "number": "72",
+      "stage": "III",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Bakemon",
+        "Ice Devimon",
+        "Devimon",
+        "Orgemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1097.jpg"
+      ],
+      "evolvesFrom": [
+        "Pagumon"
+      ]
+    },
+    {
+      "name": "Funbeemon",
+      "number": "73",
+      "stage": "III",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Waspmon",
+        "Flymon",
+        "Dokugumon",
+        "Stingmon",
+        "Gold Numemon",
+        "Kabuterimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1042.jpg"
+      ],
+      "evolvesFrom": [
+        "Tanemon"
+      ]
+    },
+    {
+      "name": "Betamon",
+      "number": "74",
+      "stage": "III",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Seadramon",
+        "Coelamon",
+        "Devimon",
+        "Numemon",
+        "Vegimon",
+        "Tuskmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1389.jpg"
+      ],
+      "evolvesFrom": [
+        "Koromon"
+      ]
+    },
+    {
+      "name": "Mushmon",
+      "number": "75",
+      "stage": "III",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Scumon",
+        "Nanimon",
+        "Woodmon",
+        "Flymon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1607.jpg"
+      ],
+      "evolvesFrom": [
+        "Tanemon"
+      ]
+    },
+    {
+      "name": "Armadimon",
+      "number": "76",
+      "stage": "III",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "Digmon",
+        "Submarimon",
+        "Golemon",
+        "Ankylomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1707.jpg"
+      ],
+      "evolvesFrom": [
+        "Tokomon"
+      ]
+    },
+    {
+      "name": "V-Mon",
+      "number": "77",
+      "stage": "III",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "Xv-Mon",
+        "V-Dramon",
+        "Lighdramon",
+        "Magnamon",
+        "Fladramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1114.jpg"
+      ],
+      "evolvesFrom": [
+        "Tunomon"
+      ]
+    },
+    {
+      "name": "Hawkmon",
+      "number": "78",
+      "stage": "III",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "Firamon",
+        "Holsmon",
+        "Shurimon",
+        "Aquilamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1706.jpg"
+      ],
+      "evolvesFrom": [
+        "Pyocomon"
+      ]
+    },
+    {
+      "name": "Wormmon",
+      "number": "79",
+      "stage": "III",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "Stingmon",
+        "Dokugumon",
+        "Snimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1392.jpg"
+      ],
+      "evolvesFrom": [
+        "Mochimon"
+      ]
+    },
+    {
+      "name": "Keramon",
+      "number": "80",
+      "stage": "III",
+      "attribute": "Unknown",
+      "image_url": "",
+      "evolvesTo": [
+        "Dokugumon",
+        "Wendimon",
+        "Octmon",
+        "Mechanorimon",
+        "Chrysalimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1626.jpg"
+      ],
+      "evolvesFrom": [
+        "Tsumemon"
+      ]
+    },
+    {
+      "name": "Aegiomon",
+      "number": "81",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Aegiochusmon",
+        "Aegiochusmon: Dark",
+        "Aegiochusmon: Holy",
+        "Aegiochusmon: Blue",
+        "Aegiochusmon: Green",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1183.jpg"
+      ],
+      "evolvesFrom": [
+        "Elecmon"
+      ]
+    },
+    {
+      "name": "Ikkakumon",
+      "number": "82",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Whamon",
+        "Mega Seadramon",
+        "Zudomon",
+        "Skullseadramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1344.jpg"
+      ],
+      "evolvesFrom": [
+        "Gomamon",
+        "Plotmon",
+        "Gabumon"
+      ]
+    },
+    {
+      "name": "Airdramon",
+      "number": "83",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Hisyaryumon",
+        "Megadramon",
+        "Aero V-Dramon",
+        "Gigadramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1011.jpg"
+      ],
+      "evolvesFrom": [
+        "Kudamon",
+        "Dorumon",
+        "Muchomon"
+      ]
+    },
+    {
+      "name": "Angemon",
+      "number": "84",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Hippogriffomon",
+        "Holy Angemon",
+        "Sirenmon",
+        "Shakk",
+        "mon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1087.jpg"
+      ],
+      "evolvesFrom": [
+        "Kudamon",
+        "Patamon"
+      ]
+    },
+    {
+      "name": "Kabuterimon",
+      "number": "85",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Lilamon",
+        "Atlur Kabuterimon",
+        "Cannonbeemon",
+        "Chimairamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1304.jpg"
+      ],
+      "evolvesFrom": [
+        "Tentomon",
+        "Funbeemon"
+      ]
+    },
+    {
+      "name": "Gargomon",
+      "number": "86",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Catch Mamemon",
+        "Mach Gaogamon",
+        "Rapidmon Perfect",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1710.jpg"
+      ],
+      "evolvesFrom": [
+        "Terriermon",
+        "Toy Agumon",
+        "Shoutmon"
+      ]
+    },
+    {
+      "name": "Garurumon",
+      "number": "87",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Were Garurumon",
+        "Blue Meramon",
+        "Taomon",
+        "Chimairamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1012.jpg"
+      ],
+      "evolvesFrom": [
+        "Bakumon",
+        "Gabumon",
+        "Lunamon"
+      ]
+    },
+    {
+      "name": "Ginryumon",
+      "number": "88",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Hisyaryumon",
+        "Skull Greymon",
+        "Butenmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1191.jpg"
+      ],
+      "evolvesFrom": [
+        "Kudamon",
+        "Falcomon",
+        "Ryudamon"
+      ]
+    },
+    {
+      "name": "Gryzmon",
+      "number": "89",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Were Garurumon",
+        "Grappu Leomon",
+        "Great Gryzmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1235.jpg"
+      ],
+      "evolvesFrom": [
+        "Bearmon",
+        "Lopmon"
+      ]
+    },
+    {
+      "name": "Greymon",
+      "number": "90",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Metal Greymon",
+        "Megadramon",
+        "Skull Greymon",
+        "Chimairamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1326.jpg"
+      ],
+      "evolvesFrom": [
+        "Agumon",
+        "Ryudamon",
+        "Hackmon"
+      ]
+    },
+    {
+      "name": "Coredramon (Blue)",
+      "number": "91",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Wingdramon",
+        "Aero V-Dramon",
+        "Gigadramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1218.jpg"
+      ],
+      "evolvesFrom": [
+        "Kotemon",
+        "Dracomon"
+      ]
+    },
+    {
+      "name": "Geo Greymon",
+      "number": "92",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Rize Greymon",
+        "Metal Tyranomon",
+        "Cyberdramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1054.jpg"
+      ],
+      "evolvesFrom": [
+        "Agumon",
+        "Hackmon",
+        "Guilmon"
+      ]
+    },
+    {
+      "name": "Strikedramon",
+      "number": "93",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Cyberdramon",
+        "Savior Hackmon",
+        "Locomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1016.jpg"
+      ],
+      "evolvesFrom": [
+        "Monodramon",
+        "Gaomon"
+      ]
+    },
+    {
+      "name": "Snimon",
+      "number": "94",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Okuwamon",
+        "Fantomon",
+        "Archnemon",
+        "Jewelbeemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1597.jpg"
+      ],
+      "evolvesFrom": [
+        "Tentomon",
+        "Ganimon",
+        "Wormmon"
+      ]
+    },
+    {
+      "name": "Zubaeagermon",
+      "number": "95",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Grademon",
+        "Megalo Growmon",
+        "Duramon",
+        "Knightmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1698.jpg"
+      ],
+      "evolvesFrom": [
+        "Zubamon",
+        "Shoutmon",
+        "Gizamon"
+      ]
+    },
+    {
+      "name": "Sorcerimon",
+      "number": "96",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Holy Angemon",
+        "Piccolomon",
+        "Wisemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1755.jpg"
+      ],
+      "evolvesFrom": [
+        "Kudamon",
+        "Kamemon",
+        "Lunamon"
+      ]
+    },
+    {
+      "name": "Tailmon",
+      "number": "97",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Nefertimon",
+        "Angewomon",
+        "Silphymon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1092.jpg"
+      ],
+      "evolvesFrom": [
+        "Plotmon",
+        "Hackmon",
+        "Snow Goburimon",
+        "Tyumon"
+      ]
+    },
+    {
+      "name": "Dobermon",
+      "number": "98",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Matadrmon",
+        "Dark Super Starmon",
+        "Cerberumon",
+        "Mummymon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1222.jpg"
+      ],
+      "evolvesFrom": [
+        "Plotmon",
+        "Gazimon"
+      ]
+    },
+    {
+      "name": "Birdramon",
+      "number": "99",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Flaremon",
+        "Garudamon",
+        "Death Meramon",
+        "Parrotmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1308.jpg"
+      ],
+      "evolvesFrom": [
+        "Coronamon",
+        "Hyokomon",
+        "Piyomon",
+        "Muchomon"
+      ]
+    },
+    {
+      "name": "Firamon",
+      "number": "100",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Flaremon",
+        "Savior Hackmon",
+        "Mistymon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1137.jpg"
+      ],
+      "evolvesFrom": [
+        "Coronamon",
+        "Hawkmon"
+      ]
+    },
+    {
+      "name": "V-Dramon",
+      "number": "101",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Wingdramon",
+        "Aero V-Dramon",
+        "Cyberdramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1397.jpg"
+      ],
+      "evolvesFrom": [
+        "Plotmon",
+        "Dracomon",
+        "V-Mon"
+      ]
+    },
+    {
+      "name": "Buraimon",
+      "number": "102",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Butenmon",
+        "Duramon",
+        "Garudamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1574.jpg"
+      ],
+      "evolvesFrom": [
+        "Zubamon",
+        "Hyokomon",
+        "Penmon"
+      ]
+    },
+    {
+      "name": "Peckmon",
+      "number": "103",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Tyilinmon",
+        "Vamdemon",
+        "Yatagaramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1702.jpg"
+      ],
+      "evolvesFrom": [
+        "Hyokomon",
+        "Falcomon",
+        "Penmon",
+        "Muchomon"
+      ]
+    },
+    {
+      "name": "Mojyamon",
+      "number": "104",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Zudomon",
+        "Piccolomon",
+        "Mistymon",
+        "Mammon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1371.jpg"
+      ],
+      "evolvesFrom": [
+        "Gomamon",
+        "Terriermon",
+        "Bearmon",
+        "Palmon"
+      ]
+    },
+    {
+      "name": "Yukidarumon",
+      "number": "105",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Crescemon",
+        "Angewomon",
+        "Panjyamon",
+        "Insekimon",
+        "Mammon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1370.jpg"
+      ],
+      "evolvesFrom": [
+        "Gomamon",
+        "Lunamon",
+        "Snow Goburimon"
+      ]
+    },
+    {
+      "name": "Unimon",
+      "number": "106",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Hippogriffomon",
+        "Holy Angemon",
+        "Tyilinmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1548.jpg"
+      ],
+      "evolvesFrom": [
+        "Bakumon",
+        "Piyomon",
+        "Elecmon",
+        "Patamon"
+      ]
+    },
+    {
+      "name": "Raptordramon",
+      "number": "107",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Grademon",
+        "Gigadramon",
+        "Tankdramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1025.jpg"
+      ],
+      "evolvesFrom": [
+        "Agumon",
+        "Monodramon",
+        "Dorumon"
+      ]
+    },
+    {
+      "name": "Revolmon",
+      "number": "108",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Pandamon",
+        "Super Starmon",
+        "Wisemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1456.jpg"
+      ],
+      "evolvesFrom": [
+        "Toy Agumon",
+        "Kotemon",
+        "Lalamon"
+      ]
+    },
+    {
+      "name": "Leomon",
+      "number": "109",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Flaremon",
+        "Grappu Leomon",
+        "Panjyamon",
+        "Loader Leomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1072.jpg"
+      ],
+      "evolvesFrom": [
+        "Bearmon",
+        "Gaomon",
+        "Lopmon"
+      ]
+    },
+    {
+      "name": "Reppamon",
+      "number": "110",
+      "stage": "IV",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Tyilinmon",
+        "Mega Seadramon",
+        "Angewomon",
+        "Doruguremon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1077.jpg"
+      ],
+      "evolvesFrom": [
+        "Kudamon",
+        "Ryudamon",
+        "Renamon"
+      ]
+    },
+    {
+      "name": "Icemon",
+      "number": "111",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Crescemon",
+        "Insekimon",
+        "Panjyamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1758.jpg"
+      ],
+      "evolvesFrom": [
+        "Gottsumon",
+        "Lunamon",
+        "Snow Goburimon"
+      ]
+    },
+    {
+      "name": "Wizarmon",
+      "number": "112",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Nanomon",
+        "Mistymon",
+        "Wisemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1377.jpg"
+      ],
+      "evolvesFrom": [
+        "Piyomon",
+        "Impmon",
+        "Dracumon"
+      ]
+    },
+    {
+      "name": "Witchmon",
+      "number": "113",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Lady Devimon",
+        "Angewomon",
+        "Lilimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1601.jpg"
+      ],
+      "evolvesFrom": [
+        "Impmon",
+        "Shamamon"
+      ]
+    },
+    {
+      "name": "Gaogamon",
+      "number": "114",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Mach Gaogamon",
+        "Savior Hackmon",
+        "Dark Super Starmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1068.jpg"
+      ],
+      "evolvesFrom": [
+        "Bearmon",
+        "Gaomon",
+        "Gazimon"
+      ]
+    },
+    {
+      "name": "Gawappamon",
+      "number": "115",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Shawujinmon",
+        "Hangyomon",
+        "Tonosama Gekomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1051.jpg"
+      ],
+      "evolvesFrom": [
+        "Terriermon",
+        "Ganimon",
+        "Kamemon"
+      ]
+    },
+    {
+      "name": "Kiwimon",
+      "number": "116",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Lilamon",
+        "Sirenmon",
+        "Delumon",
+        "Jyureimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1610.jpg"
+      ],
+      "evolvesFrom": [
+        "Falcomon",
+        "Penmon",
+        "Floramon"
+      ]
+    },
+    {
+      "name": "Kyubimon",
+      "number": "117",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Blue Meramon",
+        "Cerberumon",
+        "Taomon",
+        "Enbarrmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1395.jpg"
+      ],
+      "evolvesFrom": [
+        "Bakumon",
+        "Gabumon",
+        "Renamon"
+      ]
+    },
+    {
+      "name": "Clockmon",
+      "number": "118",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Ex-Tyranomon",
+        "Andromon",
+        "Zudomon",
+        "Knightmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1398.jpg"
+      ],
+      "evolvesFrom": [
+        "Kokuwamon",
+        "Impmon",
+        "Hagurumon"
+      ]
+    },
+    {
+      "name": "Centalmon",
+      "number": "119",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Andromon",
+        "Nanomon",
+        "Rapidmon Perfect",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1372.jpg"
+      ],
+      "evolvesFrom": [
+        "Kokuwamon",
+        "Patamon"
+      ]
+    },
+    {
+      "name": "Sunflowmon",
+      "number": "120",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Lilamon",
+        "Lilimon",
+        "Delumon",
+        "Pumpmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1058.jpg"
+      ],
+      "evolvesFrom": [
+        "Tentomon",
+        "Floramon",
+        "Lalamon",
+        "Renamon"
+      ]
+    },
+    {
+      "name": "Seadramon",
+      "number": "121",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Whamon",
+        "Mega Seadramon",
+        "Waru Seadramon",
+        "Hisyaryumon",
+        "Sharkmon",
+        "Skullseadramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1347.jpg"
+      ],
+      "evolvesFrom": [
+        "Elecmon",
+        "Dracomon",
+        "Otamamon",
+        "Betamon"
+      ]
+    },
+    {
+      "name": "Coelamon",
+      "number": "122",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Waru Seadramon",
+        "Metal Tyranomon",
+        "Anomalocarimon",
+        "Hangyomon",
+        "Skullseadramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1130.jpg"
+      ],
+      "evolvesFrom": [
+        "Ryudamon",
+        "Ganimon",
+        "Shakomon",
+        "Betamon"
+      ]
+    },
+    {
+      "name": "Shellmon",
+      "number": "123",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Whamon",
+        "Piccolomon",
+        "Anomalocarimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1368.jpg"
+      ],
+      "evolvesFrom": [
+        "Ganimon",
+        "Kamemon",
+        "Shakomon"
+      ]
+    },
+    {
+      "name": "Starmon",
+      "number": "124",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Volcamon",
+        "Super Starmon",
+        "Dark Super Starmon",
+        "Mamemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1014.jpg"
+      ],
+      "evolvesFrom": [
+        "Solarmon",
+        "Gottsumon",
+        "Dracumon"
+      ]
+    },
+    {
+      "name": "Tankmon",
+      "number": "125",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Big Mamemon",
+        "Locomon",
+        "Tankdramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1621.jpg"
+      ],
+      "evolvesFrom": [
+        "Zubamon",
+        "Toy Agumon",
+        "Hagurumon"
+      ]
+    },
+    {
+      "name": "Tuchidarumon",
+      "number": "126",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Delumon",
+        "Gerbemon",
+        "Andiramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1759.jpg"
+      ],
+      "evolvesFrom": [
+        "Gottsumon",
+        "Lalamon",
+        "Lopmon"
+      ]
+    },
+    {
+      "name": "Dinohumon",
+      "number": "127",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Shawujinmon",
+        "Grademon",
+        "Knightmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1474.jpg"
+      ],
+      "evolvesFrom": [
+        "Hyokomon",
+        "Kamemon",
+        "Kotemon"
+      ]
+    },
+    {
+      "name": "Tyranomon",
+      "number": "128",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Ex-Tyranomon",
+        "Gr",
+        "ndramon",
+        "Metal Greymon",
+        "Metal Tyranomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1363.jpg"
+      ],
+      "evolvesFrom": [
+        "Dracomon",
+        "Guilmon"
+      ]
+    },
+    {
+      "name": "Turuiemon",
+      "number": "129",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Matadrmon",
+        "Mach Gaogamon",
+        "Andiramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1102.jpg"
+      ],
+      "evolvesFrom": [
+        "Gaomon",
+        "Kotemon",
+        "Lalamon",
+        "Lopmon"
+      ]
+    },
+    {
+      "name": "Togemon",
+      "number": "130",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Lilimon",
+        "Jyureimon",
+        "Pumpmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1349.jpg"
+      ],
+      "evolvesFrom": [
+        "Palmon",
+        "Floramon",
+        "Lalamon"
+      ]
+    },
+    {
+      "name": "Drimogemon",
+      "number": "131",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Triceramon",
+        "Loader Leomon",
+        "Brachiomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1373.jpg"
+      ],
+      "evolvesFrom": [
+        "Plotmon",
+        "Gabumon",
+        "Dorumon"
+      ]
+    },
+    {
+      "name": "Dorugamon",
+      "number": "132",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Rize Greymon",
+        "Doruguremon",
+        "Great Gryzmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1396.jpg"
+      ],
+      "evolvesFrom": [
+        "Dorumon",
+        "Gazimon"
+      ]
+    },
+    {
+      "name": "Bao Hackmon",
+      "number": "133",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Rize Greymon",
+        "Savior Hackmon",
+        "Loader Leomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1115.jpg"
+      ],
+      "evolvesFrom": [
+        "Coronamon",
+        "Hackmon",
+        "Gazimon"
+      ]
+    },
+    {
+      "name": "Blimpmon",
+      "number": "134",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Locomon",
+        "Metal Mamemon",
+        "Master Blimpmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1463.jpg"
+      ],
+      "evolvesFrom": [
+        "Toy Agumon",
+        "Hagurumon"
+      ]
+    },
+    {
+      "name": "Meramon",
+      "number": "135",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Big Mamemon",
+        "Blue Meramon",
+        "Death Meramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1010.jpg"
+      ],
+      "evolvesFrom": [
+        "Coronamon",
+        "Solarmon",
+        "Bakumon"
+      ]
+    },
+    {
+      "name": "Monochromon",
+      "number": "136",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Triceramon",
+        "Cerberumon",
+        "Mammon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1369.jpg"
+      ],
+      "evolvesFrom": [
+        "Ryudamon",
+        "Gottsumon",
+        "Snow Goburimon"
+      ]
+    },
+    {
+      "name": "Lekismon",
+      "number": "137",
+      "stage": "IV",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Crescemon",
+        "Were Garurumon",
+        "Grappu Leomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1003.jpg"
+      ],
+      "evolvesFrom": [
+        "Terriermon",
+        "Lunamon",
+        "Renamon"
+      ]
+    },
+    {
+      "name": "Ice Devimon",
+      "number": "138",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Crescemon",
+        "Lady Devimon",
+        "Panjyamon",
+        "Enbarrmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1730.jpg"
+      ],
+      "evolvesFrom": [
+        "Gomamon",
+        "Snow Goburimon",
+        "Pico Devimon"
+      ]
+    },
+    {
+      "name": "Wendimon",
+      "number": "139",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Archnemon",
+        "Death Meramon",
+        "Andiramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1100.jpg"
+      ],
+      "evolvesFrom": [
+        "Lopmon",
+        "Goburimon",
+        "Keramon"
+      ]
+    },
+    {
+      "name": "Woodmon",
+      "number": "140",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Jyureimon",
+        "Taomon",
+        "Pumpmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1393.jpg"
+      ],
+      "evolvesFrom": [
+        "Palmon",
+        "Floramon",
+        "Mushmon"
+      ]
+    },
+    {
+      "name": "Orgemon",
+      "number": "141",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Skull Satamon",
+        "Mummymon",
+        "Digitamamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1394.jpg"
+      ],
+      "evolvesFrom": [
+        "Goburimon",
+        "Pico Devimon"
+      ]
+    },
+    {
+      "name": "Octmon",
+      "number": "142",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Dagomon",
+        "Digitamamon",
+        "Hangyomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1240.jpg"
+      ],
+      "evolvesFrom": [
+        "Ganimon",
+        "Kamemon",
+        "Shakomon",
+        "Keramon"
+      ]
+    },
+    {
+      "name": "Guardromon",
+      "number": "143",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Catch Mamemon",
+        "Locomon",
+        "Andromon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1341.jpg"
+      ],
+      "evolvesFrom": [
+        "Gottsumon",
+        "Hagurumon"
+      ]
+    },
+    {
+      "name": "Karatuki Numemon",
+      "number": "144",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Orochimon",
+        "Waru Seadramon",
+        "Black King Numemon",
+        "Pandamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1455.jpg"
+      ],
+      "evolvesFrom": [
+        "Kamemon",
+        "Otamamon",
+        "Shakomon"
+      ]
+    },
+    {
+      "name": "Growmon",
+      "number": "145",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Megalo Growmon",
+        "Gr",
+        "ndramon",
+        "Doruguremon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1078.jpg"
+      ],
+      "evolvesFrom": [
+        "Coronamon",
+        "Hackmon",
+        "Guilmon"
+      ]
+    },
+    {
+      "name": "Kuwagamon",
+      "number": "146",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Jyureimon",
+        "Okuwamon",
+        "Anomalocarimon",
+        "Chimairamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1367.jpg"
+      ],
+      "evolvesFrom": [
+        "Tentomon",
+        "Elecmon",
+        "Kokuwamon"
+      ]
+    },
+    {
+      "name": "Gekomon",
+      "number": "147",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Sirenmon",
+        "Tonosama Gekomon",
+        "Hangyomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1399.jpg"
+      ],
+      "evolvesFrom": [
+        "Elecmon",
+        "Otamamon",
+        "Tyumon"
+      ]
+    },
+    {
+      "name": "Geremon",
+      "number": "148",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Catch Mamemon",
+        "Super Starmon",
+        "Monzaemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1729.jpg"
+      ],
+      "evolvesFrom": [
+        "Gabumon",
+        "Gizamon",
+        "Tyumon"
+      ]
+    },
+    {
+      "name": "Coredramon (Green)",
+      "number": "149",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Megalo Growmon",
+        "Gr",
+        "ndramon",
+        "Skull Greymon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1209.jpg"
+      ],
+      "evolvesFrom": [
+        "Agumon",
+        "Dracomon"
+      ]
+    },
+    {
+      "name": "Gold Numemon",
+      "number": "150",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Waru Seadramon",
+        "Vademon",
+        "Black King Numemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1113.jpg"
+      ],
+      "evolvesFrom": [
+        "Solarmon",
+        "Funbeemon"
+      ]
+    },
+    {
+      "name": "Golemon",
+      "number": "151",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Volcamon",
+        "Mammon",
+        "Insekimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1005.jpg"
+      ],
+      "evolvesFrom": [
+        "Gottsumon",
+        "Goburimon",
+        "Armadimon"
+      ]
+    },
+    {
+      "name": "Cyclomon",
+      "number": "152",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Grademon",
+        "Cyberdramon",
+        "Brachiomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1452.jpg"
+      ],
+      "evolvesFrom": [
+        "Monodramon",
+        "Gizamon"
+      ]
+    },
+    {
+      "name": "Sangloupmon",
+      "number": "153",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Matadrmon",
+        "Vamdemon",
+        "Astamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1030.jpg"
+      ],
+      "evolvesFrom": []
+    },
+    {
+      "name": "Scumon",
+      "number": "154",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Monzaemon",
+        "Etemon",
+        "Gerbemon",
+        "Mamemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1313.jpg"
+      ],
+      "evolvesFrom": [
+        "Tyumon",
+        "Dracumon",
+        "Mushmon"
+      ]
+    },
+    {
+      "name": "Tuskmon",
+      "number": "155",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Triceramon",
+        "Gr",
+        "ndramon",
+        "Digitamamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1598.jpg"
+      ],
+      "evolvesFrom": [
+        "Goburimon",
+        "Betamon"
+      ]
+    },
+    {
+      "name": "Devimon",
+      "number": "156",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Vamdemon",
+        "Lady Devimon",
+        "Infermon",
+        "Skull Satamon",
+        "Astamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1093.jpg"
+      ],
+      "evolvesFrom": [
+        "Impmon",
+        "Pico Devimon",
+        "Betamon"
+      ]
+    },
+    {
+      "name": "Deltamon",
+      "number": "157",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Orochimon",
+        "Chimairamon",
+        "Skull Baluchimon",
+        "Metal Greymon",
+        "Sharkmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1228.jpg"
+      ],
+      "evolvesFrom": [
+        "Monodramon",
+        "Dracomon",
+        "Goburimon"
+      ]
+    },
+    {
+      "name": "Dokugumon",
+      "number": "158",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Archnemon",
+        "Mummymon",
+        "Atlur Kabuterimon",
+        "Infermon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1592.jpg"
+      ],
+      "evolvesFrom": [
+        "Funbeemon",
+        "Wormmon",
+        "Keramon"
+      ]
+    },
+    {
+      "name": "Nanimon",
+      "number": "159",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Volcamon",
+        "Super Starmon",
+        "Etemon",
+        "Mamemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1375.jpg"
+      ],
+      "evolvesFrom": [
+        "Gaomon",
+        "Mushmon"
+      ]
+    },
+    {
+      "name": "Numemon",
+      "number": "160",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Monzaemon",
+        "Dark Super Starmon",
+        "Etemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1070.jpg"
+      ],
+      "evolvesFrom": [
+        "Agumon",
+        "Otamamon",
+        "Betamon"
+      ]
+    },
+    {
+      "name": "Bakemon",
+      "number": "161",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Vamdemon",
+        "Blue Meramon",
+        "Fantomon",
+        "Enbarrmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1013.jpg"
+      ],
+      "evolvesFrom": [
+        "Bakumon",
+        "Impmon",
+        "Pico Devimon"
+      ]
+    },
+    {
+      "name": "Hyougamon",
+      "number": "162",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Zudomon",
+        "Fantomon",
+        "Panjyamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1580.jpg"
+      ],
+      "evolvesFrom": []
+    },
+    {
+      "name": "Fugamon",
+      "number": "163",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Volcamon",
+        "Skull Satamon",
+        "Garudamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1579.jpg"
+      ],
+      "evolvesFrom": [
+        "Muchomon",
+        "Shamamon"
+      ]
+    },
+    {
+      "name": "Flymon",
+      "number": "164",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Megadramon",
+        "Atlur Kabuterimon",
+        "Okuwamon",
+        "Jewelbeemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1586.jpg"
+      ],
+      "evolvesFrom": [
+        "Gizamon",
+        "Funbeemon",
+        "Mushmon"
+      ]
+    },
+    {
+      "name": "Platinum Scumon",
+      "number": "165",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Vademon",
+        "Mamemon",
+        "Metal Mamemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1752.jpg"
+      ],
+      "evolvesFrom": [
+        "Palmon",
+        "Otamamon",
+        "Tyumon"
+      ]
+    },
+    {
+      "name": "Black Tailmon",
+      "number": "166",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Pandamon",
+        "Lady Devimon",
+        "Skull Baluchimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1043.jpg"
+      ],
+      "evolvesFrom": [
+        "Gazimon",
+        "Tyumon"
+      ]
+    },
+    {
+      "name": "Vegimon",
+      "number": "167",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Tonosama Gekomon",
+        "Gerbemon",
+        "Vademon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1314.jpg"
+      ],
+      "evolvesFrom": [
+        "Palmon",
+        "Floramon",
+        "Betamon"
+      ]
+    },
+    {
+      "name": "Minotaurmon",
+      "number": "168",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Triceramon",
+        "Etemon",
+        "Grappu Leomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1017.jpg"
+      ],
+      "evolvesFrom": [
+        "Lopmon",
+        "Shamamon"
+      ]
+    },
+    {
+      "name": "Musyamon",
+      "number": "169",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Grademon",
+        "Butenmon",
+        "Hisyaryumon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1220.jpg"
+      ],
+      "evolvesFrom": [
+        "Zubamon",
+        "Kotemon",
+        "Shamamon"
+      ]
+    },
+    {
+      "name": "Mechanorimon",
+      "number": "170",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Big Mamemon",
+        "Megadramon",
+        "Nanomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1615.jpg"
+      ],
+      "evolvesFrom": [
+        "Kokuwamon",
+        "Hagurumon",
+        "Keramon"
+      ]
+    },
+    {
+      "name": "Raremon",
+      "number": "171",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Dagomon",
+        "Black King Numemon",
+        "Tonosama Gekomon",
+        "Ex-Tyranomon",
+        "Skull Baluchimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1590.jpg"
+      ],
+      "evolvesFrom": [
+        "Toy Agumon",
+        "Ganimon",
+        "Shakomon"
+      ]
+    },
+    {
+      "name": "Waspmon",
+      "number": "172",
+      "stage": "IV",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Rapidmon Perfect",
+        "Cannonbeemon",
+        "Tankdramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1454.jpg"
+      ],
+      "evolvesFrom": [
+        "Tentomon",
+        "Kokuwamon",
+        "Funbeemon"
+      ]
+    },
+    {
+      "name": "Aquilamon",
+      "number": "173",
+      "stage": "IV",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "Garudamon",
+        "Parrotmon",
+        "Silphymon",
+        "Yatagaramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1015.jpg"
+      ],
+      "evolvesFrom": [
+        "Piyomon",
+        "Penmon",
+        "Hawkmon"
+      ]
+    },
+    {
+      "name": "Ankylomon",
+      "number": "174",
+      "stage": "IV",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "Shakk",
+        "mon",
+        "Insekimon",
+        "Brachiomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1711.jpg"
+      ],
+      "evolvesFrom": [
+        "Zubamon",
+        "Gizamon",
+        "Armadimon"
+      ]
+    },
+    {
+      "name": "Xv-Mon",
+      "number": "175",
+      "stage": "IV",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "Dinobeemon",
+        "Rize Greymon",
+        "Paildramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1365.jpg"
+      ],
+      "evolvesFrom": [
+        "Dorumon",
+        "Guilmon",
+        "V-Mon"
+      ]
+    },
+    {
+      "name": "Guardromon (Gold)",
+      "number": "176",
+      "stage": "IV",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "Duramon",
+        "Cannonbeemon",
+        "Master Blimpmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1760.jpg"
+      ],
+      "evolvesFrom": [
+        "Zubamon",
+        "Solarmon",
+        "Shoutmon"
+      ]
+    },
+    {
+      "name": "Stingmon",
+      "number": "177",
+      "stage": "IV",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "Okuwamon",
+        "Jewelbeemon",
+        "Dinobeemon",
+        "Paildramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1091.jpg"
+      ],
+      "evolvesFrom": [
+        "Funbeemon",
+        "Wormmon"
+      ]
+    },
+    {
+      "name": "Chrysalimon",
+      "number": "178",
+      "stage": "IV",
+      "attribute": "Unknown",
+      "image_url": "",
+      "evolvesTo": [
+        "Dagomon",
+        "Orochimon",
+        "Archnemon",
+        "Infermon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1630.jpg"
+      ],
+      "evolvesFrom": [
+        "Monodramon",
+        "Palmon",
+        "Keramon"
+      ]
+    },
+    {
+      "name": "Submarimon",
+      "number": "179",
+      "stage": "Armor",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1145.jpg"
+      ],
+      "evolvesFrom": [
+        "Armadimon"
+      ]
+    },
+    {
+      "name": "Shurimon",
+      "number": "180",
+      "stage": "Armor",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1142.jpg"
+      ],
+      "evolvesFrom": [
+        "Hawkmon"
+      ]
+    },
+    {
+      "name": "Digmon",
+      "number": "181",
+      "stage": "Armor",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1144.jpg"
+      ],
+      "evolvesFrom": [
+        "Armadimon"
+      ]
+    },
+    {
+      "name": "Nefertimon",
+      "number": "182",
+      "stage": "Armor",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1147.jpg"
+      ],
+      "evolvesFrom": [
+        "Tailmon"
+      ]
+    },
+    {
+      "name": "Fladramon",
+      "number": "183",
+      "stage": "Armor",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1716.jpg"
+      ],
+      "evolvesFrom": [
+        "V-Mon"
+      ]
+    },
+    {
+      "name": "Pegasmon",
+      "number": "184",
+      "stage": "Armor",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1146.jpg"
+      ],
+      "evolvesFrom": [
+        "Patamon"
+      ]
+    },
+    {
+      "name": "Holsmon",
+      "number": "185",
+      "stage": "Armor",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1141.jpg"
+      ],
+      "evolvesFrom": [
+        "Hawkmon"
+      ]
+    },
+    {
+      "name": "Lighdramon",
+      "number": "186",
+      "stage": "Armor",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1139.jpg"
+      ],
+      "evolvesFrom": [
+        "V-Mon"
+      ]
+    },
+    {
+      "name": "Agnimon",
+      "number": "187",
+      "stage": "Human Hybrid",
+      "attribute": "Variable",
+      "image_url": "",
+      "evolvesTo": [
+        "Aldamon",
+        "Vritramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1676.jpg"
+      ],
+      "evolvesFrom": [
+        "Coronamon",
+        "Vritramon"
+      ]
+    },
+    {
+      "name": "Wolfmon",
+      "number": "188",
+      "stage": "Human Hybrid",
+      "attribute": "Variable",
+      "image_url": "",
+      "evolvesTo": [
+        "Beowolfmon",
+        "Garummon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1680.jpg"
+      ],
+      "evolvesFrom": [
+        "Kudamon",
+        "Garummon"
+      ]
+    },
+    {
+      "name": "Ranamon",
+      "number": "189",
+      "stage": "Human Hybrid",
+      "attribute": "Variable",
+      "image_url": "",
+      "evolvesTo": [
+        "Calamaramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1162.jpg"
+      ],
+      "evolvesFrom": [
+        "Gizamon",
+        "Calamaramon"
+      ]
+    },
+    {
+      "name": "Vritramon",
+      "number": "190",
+      "stage": "Beast Hybrid",
+      "attribute": "Variable",
+      "image_url": "",
+      "evolvesTo": [
+        "Aldamon",
+        "Agnimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1679.jpg"
+      ],
+      "evolvesFrom": [
+        "Agnimon"
+      ]
+    },
+    {
+      "name": "Calamaramon",
+      "number": "191",
+      "stage": "Beast Hybrid",
+      "attribute": "Variable",
+      "image_url": "",
+      "evolvesTo": [
+        "Ranamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1163.jpg"
+      ],
+      "evolvesFrom": [
+        "Ranamon"
+      ]
+    },
+    {
+      "name": "Garummon",
+      "number": "192",
+      "stage": "Beast Hybrid",
+      "attribute": "Variable",
+      "image_url": "",
+      "evolvesTo": [
+        "Beowolfmon",
+        "Wolfmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1681.jpg"
+      ],
+      "evolvesFrom": [
+        "Wolfmon"
+      ]
+    },
+    {
+      "name": "Aegiochusmon",
+      "number": "193",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Jupitermon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1184.jpg"
+      ],
+      "evolvesFrom": [
+        "Aegiomon"
+      ]
+    },
+    {
+      "name": "Aegiochusmon: Green",
+      "number": "194",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Jupitermon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1188.jpg"
+      ],
+      "evolvesFrom": [
+        "Aegiomon"
+      ]
+    },
+    {
+      "name": "Aegiochusmon: Dark",
+      "number": "195",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Chronomon Destroy",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1185.jpg"
+      ],
+      "evolvesFrom": [
+        "Aegiomon"
+      ]
+    },
+    {
+      "name": "Aegiochusmon: Blue",
+      "number": "196",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Jupitermon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1187.jpg"
+      ],
+      "evolvesFrom": [
+        "Aegiomon"
+      ]
+    },
+    {
+      "name": "Aegiochusmon: Holy",
+      "number": "197",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Jupitermon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1186.jpg"
+      ],
+      "evolvesFrom": [
+        "Aegiomon"
+      ]
+    },
+    {
+      "name": "Atlur Kabuterimon",
+      "number": "198",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Tyrant Kabuterimon",
+        "Herakle Kabuterimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1305.jpg"
+      ],
+      "evolvesFrom": [
+        "Kabuterimon",
+        "Dokugumon",
+        "Flymon"
+      ]
+    },
+    {
+      "name": "Andromon",
+      "number": "199",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Hi Andromon",
+        "Boltmon",
+        "Craniummon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1342.jpg"
+      ],
+      "evolvesFrom": [
+        "Clockmon",
+        "Centalmon",
+        "Guardromon"
+      ]
+    },
+    {
+      "name": "Wingdramon",
+      "number": "200",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Shine Greymon",
+        "Valdurmon",
+        "Slayerdramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1210.jpg"
+      ],
+      "evolvesFrom": [
+        "Coredramon (Blue)",
+        "V-Dramon"
+      ]
+    },
+    {
+      "name": "Aero V-Dramon",
+      "number": "201",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Goddramon",
+        "Slayerdramon",
+        "Ulforce V-Dramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1400.jpg"
+      ],
+      "evolvesFrom": [
+        "Airdramon",
+        "Coredramon (Blue)",
+        "V-Dramon"
+      ]
+    },
+    {
+      "name": "Ex-Tyranomon",
+      "number": "202",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Rust Tyranomon",
+        "Belphemon: Sleep Mode",
+        "Cherubimon (Virtue)",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1001.jpg"
+      ],
+      "evolvesFrom": [
+        "Clockmon",
+        "Tyranomon",
+        "Raremon"
+      ]
+    },
+    {
+      "name": "Angewomon",
+      "number": "203",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Junomon",
+        "Ofanimon",
+        "Holydramon",
+        "Mastemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1148.jpg"
+      ],
+      "evolvesFrom": [
+        "Tailmon",
+        "Yukidarumon",
+        "Reppamon",
+        "Witchmon"
+      ]
+    },
+    {
+      "name": "Garudamon",
+      "number": "204",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Griffomon",
+        "H",
+        "mon",
+        "Jesmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1309.jpg"
+      ],
+      "evolvesFrom": [
+        "Birdramon",
+        "Buraimon",
+        "Fugamon",
+        "Aquilamon"
+      ]
+    },
+    {
+      "name": "Grappu Leomon",
+      "number": "205",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Bancho Leomon",
+        "Marsmon",
+        "Saber Leomon",
+        "Duftmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1403.jpg"
+      ],
+      "evolvesFrom": [
+        "Gryzmon",
+        "Leomon",
+        "Lekismon",
+        "Minotaurmon"
+      ]
+    },
+    {
+      "name": "Grademon",
+      "number": "206",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Alphamon",
+        "Durandamon",
+        "Dynasmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1026.jpg"
+      ],
+      "evolvesFrom": [
+        "Zubaeagermon",
+        "Raptordramon",
+        "Dinohumon",
+        "Cyclomon",
+        "Musyamon"
+      ]
+    },
+    {
+      "name": "Great Gryzmon",
+      "number": "207",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Callismon",
+        "Cherubimon (Vice)",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1491.jpg"
+      ],
+      "evolvesFrom": [
+        "Gryzmon",
+        "Dorugamon"
+      ]
+    },
+    {
+      "name": "Cerberumon",
+      "number": "208",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Plutomon",
+        "Cerberumon: Werewolf Mode",
+        "Saber Leomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1223.jpg"
+      ],
+      "evolvesFrom": [
+        "Dobermon",
+        "Kyubimon",
+        "Monochromon",
+        "Cerberumon: Werewolf Mode"
+      ]
+    },
+    {
+      "name": "Cerberumon: Werewolf Mode",
+      "number": "209",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Plutomon",
+        "Cerberumon",
+        "Saber Leomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1224.jpg"
+      ],
+      "evolvesFrom": [
+        "Cerberumon"
+      ]
+    },
+    {
+      "name": "Cyberdramon",
+      "number": "210",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Ulforce V-Dramon",
+        "Justimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1719.jpg"
+      ],
+      "evolvesFrom": [
+        "Geo Greymon",
+        "Strikedramon",
+        "V-Dramon",
+        "Cyclomon"
+      ]
+    },
+    {
+      "name": "Jewelbeemon",
+      "number": "211",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Herakle Kabuterimon",
+        "Tiger Vespamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1484.jpg"
+      ],
+      "evolvesFrom": [
+        "Snimon",
+        "Flymon",
+        "Stingmon"
+      ]
+    },
+    {
+      "name": "Zudomon",
+      "number": "212",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Vikemon",
+        "Plesiomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1345.jpg"
+      ],
+      "evolvesFrom": [
+        "Ikkakumon",
+        "Mojyamon",
+        "Clockmon",
+        "Hyougamon"
+      ]
+    },
+    {
+      "name": "Tyilinmon",
+      "number": "213",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Sleipmon",
+        "Crossmon",
+        "Valkyrimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1084.jpg"
+      ],
+      "evolvesFrom": [
+        "Peckmon",
+        "Unimon",
+        "Reppamon"
+      ]
+    },
+    {
+      "name": "Duramon",
+      "number": "214",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "War Greymon",
+        "Dukemon",
+        "Durandamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1699.jpg"
+      ],
+      "evolvesFrom": [
+        "Zubaeagermon",
+        "Buraimon",
+        "Guardromon (Gold)"
+      ]
+    },
+    {
+      "name": "Parrotmon",
+      "number": "215",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Crossmon",
+        "H",
+        "mon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1414.jpg"
+      ],
+      "evolvesFrom": [
+        "Birdramon",
+        "Aquilamon"
+      ]
+    },
+    {
+      "name": "Panjyamon",
+      "number": "216",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Mirage Gaogamon",
+        "Saber Leomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1409.jpg"
+      ],
+      "evolvesFrom": [
+        "Yukidarumon",
+        "Leomon",
+        "Icemon",
+        "Ice Devimon",
+        "Hyougamon"
+      ]
+    },
+    {
+      "name": "Hisyaryumon",
+      "number": "217",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "ryumon",
+        "Gai",
+        "mon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1192.jpg"
+      ],
+      "evolvesFrom": [
+        "Airdramon",
+        "Ginryumon",
+        "Seadramon",
+        "Musyamon"
+      ]
+    },
+    {
+      "name": "Butenmon",
+      "number": "218",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Chronomon",
+        "Chronomon Destroy",
+        "Griffomon",
+        "Gai",
+        "mon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1575.jpg"
+      ],
+      "evolvesFrom": [
+        "Ginryumon",
+        "Buraimon",
+        "Musyamon"
+      ]
+    },
+    {
+      "name": "Flaremon",
+      "number": "219",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Apollomon",
+        "Seraphimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1138.jpg"
+      ],
+      "evolvesFrom": [
+        "Birdramon",
+        "Firamon",
+        "Leomon"
+      ]
+    },
+    {
+      "name": "Whamon",
+      "number": "220",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Leviamon",
+        "Neptunemon",
+        "Plesiomon",
+        "Marin Angemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1021.jpg"
+      ],
+      "evolvesFrom": [
+        "Ikkakumon",
+        "Seadramon",
+        "Shellmon"
+      ]
+    },
+    {
+      "name": "Holy Angemon",
+      "number": "221",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Goddramon",
+        "Seraphimon",
+        "Clavis Angemon",
+        "Slash Angemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1101.jpg"
+      ],
+      "evolvesFrom": [
+        "Angemon",
+        "Sorcerimon",
+        "Unimon"
+      ]
+    },
+    {
+      "name": "Mammon",
+      "number": "222",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Vikemon",
+        "Skull Mammon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1588.jpg"
+      ],
+      "evolvesFrom": [
+        "Mojyamon",
+        "Yukidarumon",
+        "Monochromon",
+        "Golemon"
+      ]
+    },
+    {
+      "name": "Metal Greymon",
+      "number": "223",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "War Greymon",
+        "Gai",
+        "mon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1302.jpg"
+      ],
+      "evolvesFrom": [
+        "Greymon",
+        "Tyranomon",
+        "Deltamon"
+      ]
+    },
+    {
+      "name": "Monzaemon",
+      "number": "224",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "King Etemon",
+        "Callismon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1061.jpg"
+      ],
+      "evolvesFrom": [
+        "Geremon",
+        "Scumon",
+        "Numemon"
+      ]
+    },
+    {
+      "name": "Yatagaramon",
+      "number": "225",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Valdurmon",
+        "Ravmon",
+        "Kuzuhamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1721.jpg"
+      ],
+      "evolvesFrom": [
+        "Peckmon",
+        "Aquilamon"
+      ]
+    },
+    {
+      "name": "Rize Greymon",
+      "number": "226",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Sleipmon",
+        "Shine Greymon",
+        "Magna Kidmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1071.jpg"
+      ],
+      "evolvesFrom": [
+        "Geo Greymon",
+        "Dorugamon",
+        "Bao Hackmon",
+        "Xv-Mon"
+      ]
+    },
+    {
+      "name": "Rapidmon Perfect",
+      "number": "227",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Saint Galgomon",
+        "Hi Andromon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1722.jpg"
+      ],
+      "evolvesFrom": [
+        "Gargomon",
+        "Centalmon",
+        "Waspmon"
+      ]
+    },
+    {
+      "name": "Loader Leomon",
+      "number": "228",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Bancho Leomon",
+        "Metal Garurumon",
+        "Chaosdramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1479.jpg"
+      ],
+      "evolvesFrom": [
+        "Leomon",
+        "Drimogemon",
+        "Bao Hackmon"
+      ]
+    },
+    {
+      "name": "Were Garurumon",
+      "number": "229",
+      "stage": "V",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Mercurymon",
+        "Metal Garurumon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1140.jpg"
+      ],
+      "evolvesFrom": [
+        "Garurumon",
+        "Gryzmon",
+        "Lekismon"
+      ]
+    },
+    {
+      "name": "Anomalocarimon",
+      "number": "230",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Vulcanusmon",
+        "Pukumon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1605.jpg"
+      ],
+      "evolvesFrom": [
+        "Coelamon",
+        "Shellmon",
+        "Kuwagamon"
+      ]
+    },
+    {
+      "name": "Enbarrmon",
+      "number": "231",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Sleipmon",
+        "Skull Mammon",
+        "Enbarrmon Craniummon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1920.jpg"
+      ],
+      "evolvesFrom": [
+        "Kyubimon",
+        "Ice Devimon",
+        "Bakemon"
+      ]
+    },
+    {
+      "name": "Andiramon",
+      "number": "232",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Dianamon",
+        "Cherubimon (Virtue)",
+        "Cherubimon (Vice)",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1731.jpg"
+      ],
+      "evolvesFrom": [
+        "Tuchidarumon",
+        "Turuiemon",
+        "Wendimon"
+      ]
+    },
+    {
+      "name": "Insekimon",
+      "number": "233",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Metal Etemon",
+        "Boltmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1756.jpg"
+      ],
+      "evolvesFrom": [
+        "Yukidarumon",
+        "Icemon",
+        "Golemon",
+        "Ankylomon"
+      ]
+    },
+    {
+      "name": "Omega Shoutmon",
+      "number": "234",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Pile Volcamon",
+        "Magna Kidmon",
+        "Durandamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1683.jpg"
+      ],
+      "evolvesFrom": []
+    },
+    {
+      "name": "Chimairamon",
+      "number": "235",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Grand Dracumon",
+        "Millenniumon",
+        "Mugendramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1229.jpg"
+      ],
+      "evolvesFrom": [
+        "Kabuterimon",
+        "Garurumon",
+        "Greymon",
+        "Kuwagamon",
+        "Deltamon"
+      ]
+    },
+    {
+      "name": "Catch Mamemon",
+      "number": "236",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Platinum Numemon",
+        "Prince Mamemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1044.jpg"
+      ],
+      "evolvesFrom": [
+        "Gargomon",
+        "Guardromon",
+        "Geremon"
+      ]
+    },
+    {
+      "name": "Crescemon",
+      "number": "237",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Dianamon",
+        "Cherubimon (Virtue)",
+        "Lord Knightmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1004.jpg"
+      ],
+      "evolvesFrom": [
+        "Yukidarumon",
+        "Icemon",
+        "Lekismon",
+        "Ice Devimon"
+      ]
+    },
+    {
+      "name": "Super Starmon",
+      "number": "238",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Goddramon",
+        "Prince Mamemon",
+        "Justimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1079.jpg"
+      ],
+      "evolvesFrom": [
+        "Revolmon",
+        "Starmon",
+        "Geremon",
+        "Nanimon"
+      ]
+    },
+    {
+      "name": "Skull Baluchimon",
+      "number": "239",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Skull Mammon",
+        "Skull Baluchimon Titamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1239.jpg"
+      ],
+      "evolvesFrom": [
+        "Deltamon",
+        "Black Tailmon",
+        "Raremon"
+      ]
+    },
+    {
+      "name": "Savior Hackmon",
+      "number": "240",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Gankoomon",
+        "Tiger Vespamon",
+        "Jesmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1116.jpg"
+      ],
+      "evolvesFrom": [
+        "Strikedramon",
+        "Firamon",
+        "Gaogamon",
+        "Bao Hackmon"
+      ]
+    },
+    {
+      "name": "Sirenmon",
+      "number": "241",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Marin Angemon",
+        "Ceresmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1232.jpg"
+      ],
+      "evolvesFrom": [
+        "Angemon",
+        "Kiwimon",
+        "Gekomon"
+      ]
+    },
+    {
+      "name": "Taomon",
+      "number": "242",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Venusmon",
+        "Sakuyamon",
+        "Kuzuhamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1405.jpg"
+      ],
+      "evolvesFrom": [
+        "Garurumon",
+        "Kyubimon",
+        "Woodmon"
+      ]
+    },
+    {
+      "name": "Digitamamon",
+      "number": "243",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Bacchusmon",
+        "Titamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1374.jpg"
+      ],
+      "evolvesFrom": [
+        "Orgemon",
+        "Octmon",
+        "Tuskmon"
+      ]
+    },
+    {
+      "name": "Death Meramon",
+      "number": "244",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Beelzebumon",
+        "Boltmon",
+        "Avenge Kidmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1406.jpg"
+      ],
+      "evolvesFrom": [
+        "Birdramon",
+        "Meramon",
+        "Wendimon"
+      ]
+    },
+    {
+      "name": "Delumon",
+      "number": "245",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Valdurmon",
+        "Ceresmon",
+        "Platinum Numemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1378.jpg"
+      ],
+      "evolvesFrom": [
+        "Kiwimon",
+        "Sunflowmon",
+        "Tuchidarumon"
+      ]
+    },
+    {
+      "name": "Triceramon",
+      "number": "246",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Breakdramon",
+        "Ultimate Brachiomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1033.jpg"
+      ],
+      "evolvesFrom": [
+        "Drimogemon",
+        "Monochromon",
+        "Tuskmon",
+        "Minotaurmon"
+      ]
+    },
+    {
+      "name": "Doruguremon",
+      "number": "247",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Dorugoramon",
+        "Alphamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1407.jpg"
+      ],
+      "evolvesFrom": [
+        "Reppamon",
+        "Dorugamon",
+        "Growmon"
+      ]
+    },
+    {
+      "name": "Knightmon",
+      "number": "248",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Zanbamon",
+        "Slash Angemon",
+        "Lord Knightmon",
+        "Duftmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1718.jpg"
+      ],
+      "evolvesFrom": [
+        "Zubaeagermon",
+        "Clockmon",
+        "Dinohumon"
+      ]
+    },
+    {
+      "name": "Hangyomon",
+      "number": "249",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Neptunemon",
+        "Plesiomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1606.jpg"
+      ],
+      "evolvesFrom": [
+        "Gawappamon",
+        "Coelamon",
+        "Octmon",
+        "Gekomon"
+      ]
+    },
+    {
+      "name": "Pandamon",
+      "number": "250",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Mercurymon",
+        "Mirage Gaogamon",
+        "Justimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1041.jpg"
+      ],
+      "evolvesFrom": [
+        "Revolmon",
+        "Karatuki Numemon",
+        "Black Tailmon"
+      ]
+    },
+    {
+      "name": "Pumpmon",
+      "number": "251",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Rosemon",
+        "Lotusmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1596.jpg"
+      ],
+      "evolvesFrom": [
+        "Sunflowmon",
+        "Togemon",
+        "Woodmon"
+      ]
+    },
+    {
+      "name": "Big Mamemon",
+      "number": "252",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Platinum Numemon",
+        "Prince Mamemon",
+        "Grand Locomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1028.jpg"
+      ],
+      "evolvesFrom": [
+        "Tankmon",
+        "Meramon",
+        "Mechanorimon"
+      ]
+    },
+    {
+      "name": "Piccolomon",
+      "number": "253",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Venusmon",
+        "Ofanimon",
+        "Clavis Angemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1410.jpg"
+      ],
+      "evolvesFrom": [
+        "Sorcerimon",
+        "Mojyamon",
+        "Shellmon"
+      ]
+    },
+    {
+      "name": "Hippogriffomon",
+      "number": "254",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Griffomon",
+        "Crossmon",
+        "Dynasmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1082.jpg"
+      ],
+      "evolvesFrom": [
+        "Angemon",
+        "Unimon"
+      ]
+    },
+    {
+      "name": "Brachiomon",
+      "number": "255",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "ryumon",
+        "Rust Tyranomon",
+        "Ultimate Brachiomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1724.jpg"
+      ],
+      "evolvesFrom": [
+        "Drimogemon",
+        "Cyclomon",
+        "Ankylomon"
+      ]
+    },
+    {
+      "name": "Volcamon",
+      "number": "256",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Bancho Leomon",
+        "Pile Volcamon",
+        "Gankoomon",
+        "Apollomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1059.jpg"
+      ],
+      "evolvesFrom": [
+        "Starmon",
+        "Golemon",
+        "Nanimon",
+        "Fugamon"
+      ]
+    },
+    {
+      "name": "Master Blimpmon",
+      "number": "257",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Grand Locomon",
+        "Gundramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1465.jpg"
+      ],
+      "evolvesFrom": [
+        "Blimpmon",
+        "Guardromon (Gold)"
+      ]
+    },
+    {
+      "name": "Mach Gaogamon",
+      "number": "258",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Mirage Gaogamon",
+        "Saint Galgomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1074.jpg"
+      ],
+      "evolvesFrom": [
+        "Gargomon",
+        "Gaogamon",
+        "Turuiemon"
+      ]
+    },
+    {
+      "name": "Mamemon",
+      "number": "259",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Pukumon",
+        "Prince Mamemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1412.jpg"
+      ],
+      "evolvesFrom": [
+        "Starmon",
+        "Scumon",
+        "Nanimon",
+        "Platinum Scumon"
+      ]
+    },
+    {
+      "name": "Mega Seadramon",
+      "number": "260",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Jumbo Gamemon",
+        "ryumon",
+        "Metal Seadramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1132.jpg"
+      ],
+      "evolvesFrom": [
+        "Ikkakumon",
+        "Reppamon",
+        "Seadramon"
+      ]
+    },
+    {
+      "name": "Metal Mamemon",
+      "number": "261",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Metal Garurumon",
+        "Magna Kidmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1413.jpg"
+      ],
+      "evolvesFrom": [
+        "Blimpmon",
+        "Platinum Scumon"
+      ]
+    },
+    {
+      "name": "Lilamon",
+      "number": "262",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Lilithmon",
+        "Rosemon",
+        "Pinochimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1073.jpg"
+      ],
+      "evolvesFrom": [
+        "Kabuterimon",
+        "Kiwimon",
+        "Sunflowmon"
+      ]
+    },
+    {
+      "name": "Lilimon",
+      "number": "263",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Rosemon",
+        "Ceresmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1359.jpg"
+      ],
+      "evolvesFrom": [
+        "Witchmon",
+        "Sunflowmon",
+        "Togemon"
+      ]
+    },
+    {
+      "name": "Locomon",
+      "number": "264",
+      "stage": "V",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Grand Locomon",
+        "Hi Andromon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1198.jpg"
+      ],
+      "evolvesFrom": [
+        "Strikedramon",
+        "Tankmon",
+        "Blimpmon",
+        "Guardromon"
+      ]
+    },
+    {
+      "name": "Astamon",
+      "number": "265",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Beelzebumon",
+        "Plutomon",
+        "Belphemon: Sleep Mode",
+        "Venom Vamdemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1237.jpg"
+      ],
+      "evolvesFrom": [
+        "Sangloupmon",
+        "Devimon"
+      ]
+    },
+    {
+      "name": "Archnemon",
+      "number": "266",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Lilithmon",
+        "Tyrant Kabuterimon",
+        "Lotusmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1199.jpg"
+      ],
+      "evolvesFrom": [
+        "Snimon",
+        "Wendimon",
+        "Dokugumon",
+        "Chrysalimon"
+      ]
+    },
+    {
+      "name": "Vamdemon",
+      "number": "267",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Demon",
+        "Belial Vamdemon",
+        "Venom Vamdemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1085.jpg"
+      ],
+      "evolvesFrom": [
+        "Peckmon",
+        "Sangloupmon",
+        "Devimon",
+        "Bakemon"
+      ]
+    },
+    {
+      "name": "Etemon",
+      "number": "268",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Pile Volcamon",
+        "King Etemon",
+        "Metal Etemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1311.jpg"
+      ],
+      "evolvesFrom": [
+        "Scumon",
+        "Nanimon",
+        "Numemon",
+        "Minotaurmon"
+      ]
+    },
+    {
+      "name": "Okuwamon",
+      "number": "269",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Tyrant Kabuterimon",
+        "Herakle Kabuterimon",
+        "Gran Kuwagamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1401.jpg"
+      ],
+      "evolvesFrom": [
+        "Snimon",
+        "Kuwagamon",
+        "Flymon",
+        "Stingmon"
+      ]
+    },
+    {
+      "name": "Orochimon",
+      "number": "270",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Bacchusmon",
+        "Gundramon",
+        "Minervamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1149.jpg"
+      ],
+      "evolvesFrom": [
+        "Karatuki Numemon",
+        "Deltamon",
+        "Chrysalimon"
+      ]
+    },
+    {
+      "name": "Gerbemon",
+      "number": "271",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Jumbo Gamemon",
+        "Metal Etemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1380.jpg"
+      ],
+      "evolvesFrom": [
+        "Tuchidarumon",
+        "Scumon",
+        "Vegimon"
+      ]
+    },
+    {
+      "name": "Gigadramon",
+      "number": "272",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Gundramon",
+        "Chaosdramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1402.jpg"
+      ],
+      "evolvesFrom": [
+        "Airdramon",
+        "Coredramon (Blue)",
+        "Raptordramon"
+      ]
+    },
+    {
+      "name": "Cannonbeemon",
+      "number": "273",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Saint Galgomon",
+        "Tiger Vespamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1727.jpg"
+      ],
+      "evolvesFrom": [
+        "Kabuterimon",
+        "Waspmon",
+        "Guardromon (Gold)"
+      ]
+    },
+    {
+      "name": "Groundramon",
+      "number": "274",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Megidramon",
+        "Breakdramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1211.jpg"
+      ],
+      "evolvesFrom": []
+    },
+    {
+      "name": "Sharkmon",
+      "number": "275",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Neptunemon",
+        "Metal Seadramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1907.jpg"
+      ],
+      "evolvesFrom": [
+        "Seadramon",
+        "Deltamon"
+      ]
+    },
+    {
+      "name": "Shawujinmon",
+      "number": "276",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Barbamon",
+        "Jumbo Gamemon",
+        "Pinochimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1076.jpg"
+      ],
+      "evolvesFrom": [
+        "Gawappamon",
+        "Dinohumon"
+      ]
+    },
+    {
+      "name": "Jyureimon",
+      "number": "277",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Pinochimon",
+        "Rosemon",
+        "Gran Kuwagamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1379.jpg"
+      ],
+      "evolvesFrom": [
+        "Kiwimon",
+        "Togemon",
+        "Woodmon",
+        "Kuwagamon"
+      ]
+    },
+    {
+      "name": "Skull Greymon",
+      "number": "278",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Titamon",
+        "Skull Mammon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1404.jpg"
+      ],
+      "evolvesFrom": [
+        "Ginryumon",
+        "Greymon",
+        "Coredramon (Green)"
+      ]
+    },
+    {
+      "name": "Skull Satamon",
+      "number": "279",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Barbamon",
+        "Piemon",
+        "Ebemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1006.jpg"
+      ],
+      "evolvesFrom": [
+        "Orgemon",
+        "Devimon",
+        "Fugamon"
+      ]
+    },
+    {
+      "name": "Skullseadramon",
+      "number": "280",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Leviamon",
+        "Metal Seadramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1908.jpg"
+      ],
+      "evolvesFrom": [
+        "Ikkakumon",
+        "Seadramon",
+        "Coelamon"
+      ]
+    },
+    {
+      "name": "Dark Super Starmon",
+      "number": "281",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Beel Starmon",
+        "Titamon",
+        "Ravmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1217.jpg"
+      ],
+      "evolvesFrom": [
+        "Dobermon",
+        "Gaogamon",
+        "Starmon",
+        "Numemon"
+      ]
+    },
+    {
+      "name": "Dagomon",
+      "number": "282",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Vulcanusmon",
+        "Ebemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1129.jpg"
+      ],
+      "evolvesFrom": [
+        "Octmon",
+        "Raremon",
+        "Chrysalimon"
+      ]
+    },
+    {
+      "name": "Tankdramon",
+      "number": "283",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Gundramon",
+        "Darkdramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1770.jpg"
+      ],
+      "evolvesFrom": [
+        "Raptordramon",
+        "Tankmon",
+        "Waspmon"
+      ]
+    },
+    {
+      "name": "Tonosama Gekomon",
+      "number": "284",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "King Etemon",
+        "Bacchusmon",
+        "Pukumon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1376.jpg"
+      ],
+      "evolvesFrom": [
+        "Gawappamon",
+        "Gekomon",
+        "Vegimon",
+        "Raremon"
+      ]
+    },
+    {
+      "name": "Nanomon",
+      "number": "285",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Pharaohmon",
+        "Diablomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1576.jpg"
+      ],
+      "evolvesFrom": [
+        "Wizarmon",
+        "Centalmon",
+        "Mechanorimon"
+      ]
+    },
+    {
+      "name": "Fantomon",
+      "number": "286",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Sakuyamon",
+        "Piemon",
+        "Belphemon: Sleep Mode",
+        "Ravmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1584.jpg"
+      ],
+      "evolvesFrom": [
+        "Snimon",
+        "Bakemon",
+        "Hyougamon"
+      ]
+    },
+    {
+      "name": "Black King Numemon",
+      "number": "287",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Platinum Numemon",
+        "Metal Etemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1753.jpg"
+      ],
+      "evolvesFrom": [
+        "Karatuki Numemon",
+        "Gold Numemon",
+        "Raremon"
+      ]
+    },
+    {
+      "name": "Blue Meramon",
+      "number": "288",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Marsmon",
+        "Pharaohmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1177.jpg"
+      ],
+      "evolvesFrom": [
+        "Garurumon",
+        "Kyubimon",
+        "Meramon",
+        "Bakemon"
+      ]
+    },
+    {
+      "name": "Vademon",
+      "number": "289",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Ebemon",
+        "Avenge Kidmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1411.jpg"
+      ],
+      "evolvesFrom": [
+        "Gold Numemon",
+        "Platinum Scumon",
+        "Vegimon"
+      ]
+    },
+    {
+      "name": "Matadrmon",
+      "number": "290",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Grand Dracumon",
+        "Slash Angemon",
+        "Kuzuhamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1031.jpg"
+      ],
+      "evolvesFrom": [
+        "Dobermon",
+        "Turuiemon",
+        "Sangloupmon"
+      ]
+    },
+    {
+      "name": "Mummymon",
+      "number": "291",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Pharaohmon",
+        "Hi Andromon",
+        "Avenge Kidmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1226.jpg"
+      ],
+      "evolvesFrom": [
+        "Dobermon",
+        "Orgemon",
+        "Dokugumon"
+      ]
+    },
+    {
+      "name": "Mistymon",
+      "number": "292",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Chaos Dukemon",
+        "Zanbamon",
+        "Medieval Dukemon",
+        "Dynasmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1602.jpg"
+      ],
+      "evolvesFrom": [
+        "Firamon",
+        "Mojyamon",
+        "Wizarmon"
+      ]
+    },
+    {
+      "name": "Megadramon",
+      "number": "293",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Megidramon",
+        "Mugendramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1301.jpg"
+      ],
+      "evolvesFrom": [
+        "Airdramon",
+        "Greymon",
+        "Flymon",
+        "Mechanorimon"
+      ]
+    },
+    {
+      "name": "Megalo Growmon",
+      "number": "294",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Megidramon",
+        "Dukemon",
+        "Chaos Dukemon",
+        "Chaosdramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1134.jpg"
+      ],
+      "evolvesFrom": [
+        "Zubaeagermon",
+        "Growmon",
+        "Coredramon (Green)"
+      ]
+    },
+    {
+      "name": "Metal Tyranomon",
+      "number": "295",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Rust Tyranomon",
+        "Mugendramon",
+        "Ultimate Brachiomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1364.jpg"
+      ],
+      "evolvesFrom": [
+        "Geo Greymon",
+        "Coelamon",
+        "Tyranomon"
+      ]
+    },
+    {
+      "name": "Lucemon: Falldown Mode",
+      "number": "296",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Lucemon: Satan Mode",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1039.jpg"
+      ],
+      "evolvesFrom": [
+        "Lucemon"
+      ]
+    },
+    {
+      "name": "Lady Devimon",
+      "number": "297",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Lilithmon",
+        "Beel Starmon",
+        "Mastemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1107.jpg"
+      ],
+      "evolvesFrom": [
+        "Witchmon",
+        "Ice Devimon",
+        "Devimon",
+        "Black Tailmon"
+      ]
+    },
+    {
+      "name": "Wisemon",
+      "number": "298",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Demon",
+        "Chaos Dukemon",
+        "Ancient Wisemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1726.jpg"
+      ],
+      "evolvesFrom": [
+        "Sorcerimon",
+        "Revolmon",
+        "Wizarmon"
+      ]
+    },
+    {
+      "name": "Waru Seadramon",
+      "number": "299",
+      "stage": "V",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Leviamon",
+        "Megidramon",
+        "Metal Seadramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1133.jpg"
+      ],
+      "evolvesFrom": [
+        "Seadramon",
+        "Coelamon",
+        "Karatuki Numemon",
+        "Gold Numemon"
+      ]
+    },
+    {
+      "name": "Shakkoumon",
+      "number": "300",
+      "stage": "V",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "Goddramon",
+        "Junomon",
+        "Vikemon",
+        "Holydramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1723.jpg"
+      ],
+      "evolvesFrom": []
+    },
+    {
+      "name": "Silphymon",
+      "number": "301",
+      "stage": "V",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "Beel Starmon",
+        "Minervamon",
+        "Valkyrimon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1720.jpg"
+      ],
+      "evolvesFrom": [
+        "Tailmon",
+        "Aquilamon"
+      ]
+    },
+    {
+      "name": "Dinobeemon",
+      "number": "302",
+      "stage": "V",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "Gran Kuwagamon",
+        "Tiger Vespamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1023.jpg"
+      ],
+      "evolvesFrom": [
+        "Xv-Mon",
+        "Stingmon"
+      ]
+    },
+    {
+      "name": "Paildramon",
+      "number": "303",
+      "stage": "V",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "Dorugoramon",
+        "Imperialdramon: Dragon Mode",
+        "Darkdramon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1408.jpg"
+      ],
+      "evolvesFrom": [
+        "Xv-Mon",
+        "Stingmon"
+      ]
+    },
+    {
+      "name": "Infermon",
+      "number": "304",
+      "stage": "V",
+      "attribute": "Unknown",
+      "image_url": "",
+      "evolvesTo": [
+        "Belial Vamdemon",
+        "Diablomon",
+        "Cherubimon (Vice)",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1627.jpg"
+      ],
+      "evolvesFrom": [
+        "Devimon",
+        "Dokugumon",
+        "Chrysalimon"
+      ]
+    },
+    {
+      "name": "Aldamon",
+      "number": "305",
+      "stage": "Fusion Hybrid",
+      "attribute": "Variable",
+      "image_url": "",
+      "evolvesTo": [
+        "Kaiser Greymon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1669.jpg"
+      ],
+      "evolvesFrom": [
+        "Agnimon",
+        "Vritramon"
+      ]
+    },
+    {
+      "name": "Beowolfmon",
+      "number": "306",
+      "stage": "Fusion Hybrid",
+      "attribute": "Variable",
+      "image_url": "",
+      "evolvesTo": [
+        "Magna Garurumon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1670.jpg"
+      ],
+      "evolvesFrom": [
+        "Wolfmon",
+        "Garummon"
+      ]
+    },
+    {
+      "name": "Apollomon",
+      "number": "307",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Grace Novamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1173.jpg"
+      ],
+      "evolvesFrom": [
+        "Flaremon",
+        "Volcamon"
+      ]
+    },
+    {
+      "name": "Alphamon",
+      "number": "308",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Alphamon:",
+        "ryuken",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1416.jpg"
+      ],
+      "evolvesFrom": [
+        "Grademon",
+        "Doruguremon"
+      ]
+    },
+    {
+      "name": "Ulforce V-Dramon",
+      "number": "309",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1417.jpg"
+      ],
+      "evolvesFrom": [
+        "Aero V-Dramon",
+        "Cyberdramon"
+      ]
+    },
+    {
+      "name": "Valdurmon",
+      "number": "310",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Chaosmon: Valdur Arm",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1117.jpg"
+      ],
+      "evolvesFrom": [
+        "Wingdramon",
+        "Yatagaramon",
+        "Delumon"
+      ]
+    },
+    {
+      "name": "Venusmon",
+      "number": "311",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1172.jpg"
+      ],
+      "evolvesFrom": [
+        "Taomon",
+        "Piccolomon"
+      ]
+    },
+    {
+      "name": "War Greymon",
+      "number": "312",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Omegamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1027.jpg"
+      ],
+      "evolvesFrom": [
+        "Duramon",
+        "Metal Greymon"
+      ]
+    },
+    {
+      "name": "Ouryumon",
+      "number": "313",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Alphamon:",
+        "ryuken",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1193.jpg"
+      ],
+      "evolvesFrom": []
+    },
+    {
+      "name": "Ofanimon",
+      "number": "314",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1421.jpg"
+      ],
+      "evolvesFrom": [
+        "Angewomon",
+        "Piccolomon"
+      ]
+    },
+    {
+      "name": "Clavis Angemon",
+      "number": "315",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1613.jpg"
+      ],
+      "evolvesFrom": [
+        "Holy Angemon",
+        "Piccolomon"
+      ]
+    },
+    {
+      "name": "Craniummon",
+      "number": "316",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Enbarrmon Craniummon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1734.jpg"
+      ],
+      "evolvesFrom": [
+        "Andromon"
+      ]
+    },
+    {
+      "name": "Crossmon",
+      "number": "317",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1197.jpg"
+      ],
+      "evolvesFrom": [
+        "Tyilinmon",
+        "Parrotmon",
+        "Hippogriffomon"
+      ]
+    },
+    {
+      "name": "Chronomon",
+      "number": "318",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1045.jpg"
+      ],
+      "evolvesFrom": [
+        "Butenmon"
+      ]
+    },
+    {
+      "name": "Cherubimon (Vice)",
+      "number": "319",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1774.jpg"
+      ],
+      "evolvesFrom": [
+        "Great Gryzmon",
+        "Andiramon",
+        "Infermon"
+      ]
+    },
+    {
+      "name": "Cherubimon (Virtue)",
+      "number": "320",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1735.jpg"
+      ],
+      "evolvesFrom": [
+        "Ex-Tyranomon",
+        "Andiramon",
+        "Crescemon"
+      ]
+    },
+    {
+      "name": "Goddramon",
+      "number": "321",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1048.jpg"
+      ],
+      "evolvesFrom": [
+        "Aero V-Dramon",
+        "Holy Angemon",
+        "Super Starmon",
+        "Shakkoumon"
+      ]
+    },
+    {
+      "name": "Shine Greymon",
+      "number": "322",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Shine Greymon: Burst Mode",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1094.jpg"
+      ],
+      "evolvesFrom": [
+        "Wingdramon",
+        "Rize Greymon"
+      ]
+    },
+    {
+      "name": "Justimon",
+      "number": "323",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1737.jpg"
+      ],
+      "evolvesFrom": [
+        "Cyberdramon",
+        "Super Starmon",
+        "Pandamon"
+      ]
+    },
+    {
+      "name": "Skull Mammon",
+      "number": "324",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1461.jpg"
+      ],
+      "evolvesFrom": [
+        "Mammon",
+        "Enbarrmon",
+        "Skull Baluchimon",
+        "Skull Greymon"
+      ]
+    },
+    {
+      "name": "Slash Angemon",
+      "number": "325",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1614.jpg"
+      ],
+      "evolvesFrom": [
+        "Holy Angemon",
+        "Knightmon",
+        "Matadrmon"
+      ]
+    },
+    {
+      "name": "Sleipmon",
+      "number": "326",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1086.jpg"
+      ],
+      "evolvesFrom": [
+        "Tyilinmon",
+        "Rize Greymon",
+        "Enbarrmon"
+      ]
+    },
+    {
+      "name": "Slayerdramon",
+      "number": "327",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Examon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1213.jpg"
+      ],
+      "evolvesFrom": [
+        "Wingdramon",
+        "Aero V-Dramon"
+      ]
+    },
+    {
+      "name": "Seraphimon",
+      "number": "328",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1315.jpg"
+      ],
+      "evolvesFrom": [
+        "Flaremon",
+        "Holy Angemon"
+      ]
+    },
+    {
+      "name": "Saint Galgomon",
+      "number": "329",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1741.jpg"
+      ],
+      "evolvesFrom": [
+        "Rapidmon Perfect",
+        "Mach Gaogamon",
+        "Cannonbeemon"
+      ]
+    },
+    {
+      "name": "Durandamon",
+      "number": "330",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1700.jpg"
+      ],
+      "evolvesFrom": [
+        "Grademon",
+        "Duramon",
+        "Omega Shoutmon"
+      ]
+    },
+    {
+      "name": "Neptunemon",
+      "number": "331",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1075.jpg"
+      ],
+      "evolvesFrom": [
+        "Whamon",
+        "Hangyomon",
+        "Sharkmon"
+      ]
+    },
+    {
+      "name": "Hi Andromon",
+      "number": "332",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1426.jpg"
+      ],
+      "evolvesFrom": [
+        "Andromon",
+        "Rapidmon Perfect",
+        "Locomon",
+        "Mummymon"
+      ]
+    },
+    {
+      "name": "Bancho Leomon",
+      "number": "333",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Chaosmon: Valdur Arm",
+        "Chaosmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1049.jpg"
+      ],
+      "evolvesFrom": [
+        "Grappu Leomon",
+        "Loader Leomon",
+        "Volcamon"
+      ]
+    },
+    {
+      "name": "Herakle Kabuterimon",
+      "number": "334",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1306.jpg"
+      ],
+      "evolvesFrom": [
+        "Atlur Kabuterimon",
+        "Jewelbeemon",
+        "Okuwamon"
+      ]
+    },
+    {
+      "name": "Hououmon",
+      "number": "335",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1310.jpg"
+      ],
+      "evolvesFrom": []
+    },
+    {
+      "name": "Holydramon",
+      "number": "336",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1453.jpg"
+      ],
+      "evolvesFrom": [
+        "Angewomon",
+        "Shakkoumon"
+      ]
+    },
+    {
+      "name": "Mastemon",
+      "number": "337",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1748.jpg"
+      ],
+      "evolvesFrom": [
+        "Angewomon",
+        "Lady Devimon"
+      ]
+    },
+    {
+      "name": "Marin Angemon",
+      "number": "338",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1024.jpg"
+      ],
+      "evolvesFrom": [
+        "Whamon",
+        "Sirenmon"
+      ]
+    },
+    {
+      "name": "Marsmon",
+      "number": "339",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1174.jpg"
+      ],
+      "evolvesFrom": [
+        "Grappu Leomon",
+        "Blue Meramon"
+      ]
+    },
+    {
+      "name": "Jupitermon",
+      "number": "340",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Jupitermon: Wrath Mode",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1168.jpg"
+      ],
+      "evolvesFrom": [
+        "Aegiochusmon",
+        "Aegiochusmon: Green",
+        "Aegiochusmon: Blue",
+        "Aegiochusmon: Holy"
+      ]
+    },
+    {
+      "name": "Ravmon",
+      "number": "341",
+      "stage": "VI",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Ravmon: Burst Mode",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1740.jpg"
+      ],
+      "evolvesFrom": [
+        "Yatagaramon",
+        "Dark Super Starmon",
+        "Fantomon"
+      ]
+    },
+    {
+      "name": "Ultimate Brachiomon",
+      "number": "342",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1725.jpg"
+      ],
+      "evolvesFrom": [
+        "Triceramon",
+        "Brachiomon",
+        "Metal Tyranomon"
+      ]
+    },
+    {
+      "name": "Vulcanusmon",
+      "number": "343",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1178.jpg"
+      ],
+      "evolvesFrom": [
+        "Anomalocarimon",
+        "Dagomon"
+      ]
+    },
+    {
+      "name": "Gankoomon",
+      "number": "344",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1688.jpg"
+      ],
+      "evolvesFrom": [
+        "Savior Hackmon",
+        "Volcamon"
+      ]
+    },
+    {
+      "name": "Kuzuhamon",
+      "number": "345",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1754.jpg"
+      ],
+      "evolvesFrom": [
+        "Yatagaramon",
+        "Taomon",
+        "Matadrmon"
+      ]
+    },
+    {
+      "name": "Grand Locomon",
+      "number": "346",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1704.jpg"
+      ],
+      "evolvesFrom": [
+        "Big Mamemon",
+        "Master Blimpmon",
+        "Locomon"
+      ]
+    },
+    {
+      "name": "Griffomon",
+      "number": "347",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1083.jpg"
+      ],
+      "evolvesFrom": [
+        "Garudamon",
+        "Butenmon",
+        "Hippogriffomon"
+      ]
+    },
+    {
+      "name": "Ceresmon",
+      "number": "348",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Ceresmon Medium",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1176.jpg"
+      ],
+      "evolvesFrom": [
+        "Sirenmon",
+        "Delumon",
+        "Lilimon",
+        "Ceresmon Medium"
+      ]
+    },
+    {
+      "name": "Ceresmon Medium",
+      "number": "349",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Ceresmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1189.jpg"
+      ],
+      "evolvesFrom": [
+        "Ceresmon"
+      ]
+    },
+    {
+      "name": "Saber Leomon",
+      "number": "350",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1424.jpg"
+      ],
+      "evolvesFrom": [
+        "Grappu Leomon",
+        "Cerberumon",
+        "Cerberumon: Werewolf Mode",
+        "Panjyamon"
+      ]
+    },
+    {
+      "name": "Sakuyamon",
+      "number": "351",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1425.jpg"
+      ],
+      "evolvesFrom": [
+        "Taomon",
+        "Fantomon"
+      ]
+    },
+    {
+      "name": "Jesmon",
+      "number": "352",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1749.jpg"
+      ],
+      "evolvesFrom": [
+        "Garudamon",
+        "Savior Hackmon"
+      ]
+    },
+    {
+      "name": "Jumbo Gamemon",
+      "number": "353",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1098.jpg"
+      ],
+      "evolvesFrom": [
+        "Mega Seadramon",
+        "Gerbemon",
+        "Shawujinmon"
+      ]
+    },
+    {
+      "name": "Dianamon",
+      "number": "354",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Grace Novamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1733.jpg"
+      ],
+      "evolvesFrom": [
+        "Andiramon",
+        "Crescemon"
+      ]
+    },
+    {
+      "name": "Dynasmon",
+      "number": "355",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1738.jpg"
+      ],
+      "evolvesFrom": [
+        "Grademon",
+        "Hippogriffomon",
+        "Mistymon"
+      ]
+    },
+    {
+      "name": "Duftmon",
+      "number": "356",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Duftmon: Leopard Mode",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1739.jpg"
+      ],
+      "evolvesFrom": [
+        "Grappu Leomon",
+        "Knightmon",
+        "Duftmon: Leopard Mode"
+      ]
+    },
+    {
+      "name": "Duftmon: Leopard Mode",
+      "number": "357",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Duftmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1743.jpg"
+      ],
+      "evolvesFrom": [
+        "Duftmon"
+      ]
+    },
+    {
+      "name": "Dorugoramon",
+      "number": "358",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1019.jpg"
+      ],
+      "evolvesFrom": [
+        "Doruguremon",
+        "Paildramon"
+      ]
+    },
+    {
+      "name": "Pile Volcamon",
+      "number": "359",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1060.jpg"
+      ],
+      "evolvesFrom": [
+        "Omega Shoutmon",
+        "Volcamon",
+        "Etemon"
+      ]
+    },
+    {
+      "name": "Prince Mamemon",
+      "number": "360",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1429.jpg"
+      ],
+      "evolvesFrom": [
+        "Catch Mamemon",
+        "Super Starmon",
+        "Big Mamemon",
+        "Mamemon"
+      ]
+    },
+    {
+      "name": "Plesiomon",
+      "number": "361",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1450.jpg"
+      ],
+      "evolvesFrom": [
+        "Zudomon",
+        "Whamon",
+        "Hangyomon"
+      ]
+    },
+    {
+      "name": "Boltmon",
+      "number": "362",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1431.jpg"
+      ],
+      "evolvesFrom": [
+        "Andromon",
+        "Insekimon",
+        "Death Meramon"
+      ]
+    },
+    {
+      "name": "Mirage Gaogamon",
+      "number": "363",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Mirage Gaogamon: Burst Mode",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1095.jpg"
+      ],
+      "evolvesFrom": [
+        "Panjyamon",
+        "Pandamon",
+        "Mach Gaogamon"
+      ]
+    },
+    {
+      "name": "Metal Garurumon",
+      "number": "364",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Omegamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1135.jpg"
+      ],
+      "evolvesFrom": [
+        "Loader Leomon",
+        "Were Garurumon",
+        "Metal Mamemon"
+      ]
+    },
+    {
+      "name": "Metal Seadramon",
+      "number": "365",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1434.jpg"
+      ],
+      "evolvesFrom": [
+        "Mega Seadramon",
+        "Sharkmon",
+        "Skullseadramon",
+        "Waru Seadramon"
+      ]
+    },
+    {
+      "name": "Medieval Dukemon",
+      "number": "366",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1603.jpg"
+      ],
+      "evolvesFrom": [
+        "Mistymon"
+      ]
+    },
+    {
+      "name": "Rosemon",
+      "number": "367",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "Rosemon: Burst Mode",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1057.jpg"
+      ],
+      "evolvesFrom": [
+        "Pumpmon",
+        "Lilamon",
+        "Lilimon",
+        "Jyureimon"
+      ]
+    },
+    {
+      "name": "Lotusmon",
+      "number": "368",
+      "stage": "VI",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1742.jpg"
+      ],
+      "evolvesFrom": [
+        "Pumpmon",
+        "Archnemon"
+      ]
+    },
+    {
+      "name": "Avenge Kidmon",
+      "number": "369",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1617.jpg"
+      ],
+      "evolvesFrom": [
+        "Death Meramon",
+        "Vademon",
+        "Mummymon"
+      ]
+    },
+    {
+      "name": "Ebemon",
+      "number": "370",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1451.jpg"
+      ],
+      "evolvesFrom": [
+        "Skull Satamon",
+        "Dagomon",
+        "Vademon"
+      ]
+    },
+    {
+      "name": "Venom Vamdemon",
+      "number": "371",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1600.jpg"
+      ],
+      "evolvesFrom": [
+        "Astamon",
+        "Vamdemon"
+      ]
+    },
+    {
+      "name": "Ancient Wisemon",
+      "number": "372",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1338.jpg"
+      ],
+      "evolvesFrom": [
+        "Wisemon"
+      ]
+    },
+    {
+      "name": "Gaioumon",
+      "number": "373",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1744.jpg"
+      ],
+      "evolvesFrom": []
+    },
+    {
+      "name": "Chaos Dukemon",
+      "number": "374",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1150.jpg"
+      ],
+      "evolvesFrom": [
+        "Mistymon",
+        "Megalo Growmon",
+        "Wisemon"
+      ]
+    },
+    {
+      "name": "Chaosdramon",
+      "number": "375",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1422.jpg"
+      ],
+      "evolvesFrom": [
+        "Loader Leomon",
+        "Gigadramon",
+        "Megalo Growmon"
+      ]
+    },
+    {
+      "name": "Callismon",
+      "number": "376",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1492.jpg"
+      ],
+      "evolvesFrom": [
+        "Great Gryzmon",
+        "Monzaemon"
+      ]
+    },
+    {
+      "name": "Gundramon",
+      "number": "377",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1194.jpg"
+      ],
+      "evolvesFrom": [
+        "Master Blimpmon",
+        "Orochimon",
+        "Gigadramon",
+        "Tankdramon"
+      ]
+    },
+    {
+      "name": "King Etemon",
+      "number": "378",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1127.jpg"
+      ],
+      "evolvesFrom": [
+        "Monzaemon",
+        "Etemon",
+        "Tonosama Gekomon"
+      ]
+    },
+    {
+      "name": "Grand Dracumon",
+      "number": "379",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1032.jpg"
+      ],
+      "evolvesFrom": [
+        "Chimairamon",
+        "Matadrmon"
+      ]
+    },
+    {
+      "name": "Chronomon Destroy",
+      "number": "380",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1046.jpg"
+      ],
+      "evolvesFrom": [
+        "Aegiochusmon: Dark",
+        "Butenmon"
+      ]
+    },
+    {
+      "name": "Zanbamon",
+      "number": "381",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1225.jpg"
+      ],
+      "evolvesFrom": [
+        "Knightmon",
+        "Mistymon"
+      ]
+    },
+    {
+      "name": "Undead Plutomon",
+      "number": "382",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1912.jpg"
+      ],
+      "evolvesFrom": [
+        "Plutomon"
+      ]
+    },
+    {
+      "name": "Darkdramon",
+      "number": "383",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Chaosmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1771.jpg"
+      ],
+      "evolvesFrom": [
+        "Tankdramon",
+        "Paildramon"
+      ]
+    },
+    {
+      "name": "Tiger Vespamon",
+      "number": "384",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1745.jpg"
+      ],
+      "evolvesFrom": [
+        "Jewelbeemon",
+        "Savior Hackmon",
+        "Cannonbeemon",
+        "Dinobeemon"
+      ]
+    },
+    {
+      "name": "Titamon",
+      "number": "385",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Skull Baluchimon Titamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1440.jpg"
+      ],
+      "evolvesFrom": [
+        "Digitamamon",
+        "Skull Greymon",
+        "Dark Super Starmon"
+      ]
+    },
+    {
+      "name": "Tyrant Kabuterimon",
+      "number": "386",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1128.jpg"
+      ],
+      "evolvesFrom": [
+        "Atlur Kabuterimon",
+        "Archnemon",
+        "Okuwamon"
+      ]
+    },
+    {
+      "name": "Demon",
+      "number": "387",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1038.jpg"
+      ],
+      "evolvesFrom": [
+        "Vamdemon",
+        "Wisemon"
+      ]
+    },
+    {
+      "name": "Dukemon",
+      "number": "388",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Dukemon: Crimson Mode",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1126.jpg"
+      ],
+      "evolvesFrom": [
+        "Duramon",
+        "Megalo Growmon"
+      ]
+    },
+    {
+      "name": "Bacchusmon",
+      "number": "389",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Bacchusmon Drunk",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1179.jpg"
+      ],
+      "evolvesFrom": [
+        "Digitamamon",
+        "Orochimon",
+        "Tonosama Gekomon",
+        "Bacchusmon Drunk"
+      ]
+    },
+    {
+      "name": "Bacchusmon Drunk",
+      "number": "390",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Bacchusmon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1767.jpg"
+      ],
+      "evolvesFrom": [
+        "Bacchusmon"
+      ]
+    },
+    {
+      "name": "Barbamon",
+      "number": "391",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1036.jpg"
+      ],
+      "evolvesFrom": [
+        "Shawujinmon",
+        "Skull Satamon"
+      ]
+    },
+    {
+      "name": "Piemon",
+      "number": "392",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Apocalymon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1427.jpg"
+      ],
+      "evolvesFrom": [
+        "Skull Satamon",
+        "Fantomon"
+      ]
+    },
+    {
+      "name": "Pinochimon",
+      "number": "393",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1428.jpg"
+      ],
+      "evolvesFrom": [
+        "Lilamon",
+        "Shawujinmon",
+        "Jyureimon"
+      ]
+    },
+    {
+      "name": "Pharaohmon",
+      "number": "394",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1227.jpg"
+      ],
+      "evolvesFrom": [
+        "Nanomon",
+        "Blue Meramon",
+        "Mummymon"
+      ]
+    },
+    {
+      "name": "Pukumon",
+      "number": "395",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1196.jpg"
+      ],
+      "evolvesFrom": [
+        "Anomalocarimon",
+        "Mamemon",
+        "Tonosama Gekomon"
+      ]
+    },
+    {
+      "name": "Platinum Numemon",
+      "number": "396",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1069.jpg"
+      ],
+      "evolvesFrom": [
+        "Catch Mamemon",
+        "Delumon",
+        "Big Mamemon",
+        "Black King Numemon"
+      ]
+    },
+    {
+      "name": "Plutomon",
+      "number": "397",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Undead Plutomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1180.jpg"
+      ],
+      "evolvesFrom": [
+        "Cerberumon",
+        "Cerberumon: Werewolf Mode",
+        "Astamon"
+      ]
+    },
+    {
+      "name": "Breakdramon",
+      "number": "398",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Examon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1214.jpg"
+      ],
+      "evolvesFrom": [
+        "Triceramon",
+        "Groundramon"
+      ]
+    },
+    {
+      "name": "Belial Vamdemon",
+      "number": "399",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1233.jpg"
+      ],
+      "evolvesFrom": [
+        "Vamdemon",
+        "Infermon"
+      ]
+    },
+    {
+      "name": "Beel Starmon",
+      "number": "400",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1195.jpg"
+      ],
+      "evolvesFrom": [
+        "Dark Super Starmon",
+        "Lady Devimon",
+        "Silphymon"
+      ]
+    },
+    {
+      "name": "Beelzebumon",
+      "number": "401",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Beelzebumon: Blast Mode",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1035.jpg"
+      ],
+      "evolvesFrom": [
+        "Death Meramon",
+        "Astamon"
+      ]
+    },
+    {
+      "name": "Belphemon: Sleep Mode",
+      "number": "402",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Belphemon: Rage Mode",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1439.jpg"
+      ],
+      "evolvesFrom": [
+        "Ex-Tyranomon",
+        "Astamon",
+        "Fantomon"
+      ]
+    },
+    {
+      "name": "Magna Kidmon",
+      "number": "403",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1616.jpg"
+      ],
+      "evolvesFrom": [
+        "Rize Greymon",
+        "Omega Shoutmon",
+        "Metal Mamemon"
+      ]
+    },
+    {
+      "name": "Minervamon",
+      "number": "404",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Mervamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1747.jpg"
+      ],
+      "evolvesFrom": [
+        "Orochimon",
+        "Silphymon"
+      ]
+    },
+    {
+      "name": "Millenniumon",
+      "number": "405",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1230.jpg"
+      ],
+      "evolvesFrom": [
+        "Chimairamon",
+        "Mugendramon"
+      ]
+    },
+    {
+      "name": "Mugendramon",
+      "number": "406",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Millenniumon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1385.jpg"
+      ],
+      "evolvesFrom": [
+        "Chimairamon",
+        "Megadramon",
+        "Metal Tyranomon"
+      ]
+    },
+    {
+      "name": "Megidramon",
+      "number": "407",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1047.jpg"
+      ],
+      "evolvesFrom": [
+        "Groundramon",
+        "Megadramon",
+        "Megalo Growmon",
+        "Waru Seadramon"
+      ]
+    },
+    {
+      "name": "Metal Etemon",
+      "number": "408",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1312.jpg"
+      ],
+      "evolvesFrom": [
+        "Insekimon",
+        "Etemon",
+        "Gerbemon",
+        "Black King Numemon"
+      ]
+    },
+    {
+      "name": "Mercurymon",
+      "number": "409",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1080.jpg"
+      ],
+      "evolvesFrom": [
+        "Were Garurumon",
+        "Pandamon"
+      ]
+    },
+    {
+      "name": "Junomon",
+      "number": "410",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Junomon: Hysteric Mode",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1170.jpg"
+      ],
+      "evolvesFrom": [
+        "Angewomon",
+        "Shakkoumon",
+        "Junomon: Hysteric Mode"
+      ]
+    },
+    {
+      "name": "Junomon: Hysteric Mode",
+      "number": "411",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "Junomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1171.jpg"
+      ],
+      "evolvesFrom": [
+        "Junomon"
+      ]
+    },
+    {
+      "name": "Rust Tyranomon",
+      "number": "412",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1383.jpg"
+      ],
+      "evolvesFrom": [
+        "Ex-Tyranomon",
+        "Brachiomon",
+        "Metal Tyranomon"
+      ]
+    },
+    {
+      "name": "Leviamon",
+      "number": "413",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1037.jpg"
+      ],
+      "evolvesFrom": [
+        "Whamon",
+        "Skullseadramon",
+        "Waru Seadramon"
+      ]
+    },
+    {
+      "name": "Lilithmon",
+      "number": "414",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1034.jpg"
+      ],
+      "evolvesFrom": [
+        "Lilamon",
+        "Archnemon",
+        "Lady Devimon"
+      ]
+    },
+    {
+      "name": "Lord Knightmon",
+      "number": "415",
+      "stage": "VI",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1703.jpg"
+      ],
+      "evolvesFrom": [
+        "Crescemon",
+        "Knightmon"
+      ]
+    },
+    {
+      "name": "Imperialdramon: Dragon Mode",
+      "number": "416",
+      "stage": "VI",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "Imperialdramon: Fighter Mode",
+        "Imperialdramon: Paladin Mode",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1732.jpg"
+      ],
+      "evolvesFrom": [
+        "Paildramon",
+        "Imperialdramon: Fighter Mode"
+      ]
+    },
+    {
+      "name": "Imperialdramon: Fighter Mode",
+      "number": "417",
+      "stage": "VI",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "Imperialdramon: Paladin Mode",
+        "Imperialdramon: Dragon Mode",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1419.jpg"
+      ],
+      "evolvesFrom": [
+        "Imperialdramon: Dragon Mode"
+      ]
+    },
+    {
+      "name": "Vikemon",
+      "number": "418",
+      "stage": "VI",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1346.jpg"
+      ],
+      "evolvesFrom": [
+        "Zudomon",
+        "Mammon",
+        "Shakkoumon"
+      ]
+    },
+    {
+      "name": "Valkyrimon",
+      "number": "419",
+      "stage": "VI",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1773.jpg"
+      ],
+      "evolvesFrom": [
+        "Tyilinmon",
+        "Silphymon"
+      ]
+    },
+    {
+      "name": "Gran Kuwagamon",
+      "number": "420",
+      "stage": "VI",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1423.jpg"
+      ],
+      "evolvesFrom": [
+        "Okuwamon",
+        "Jyureimon",
+        "Dinobeemon"
+      ]
+    },
+    {
+      "name": "Diablomon",
+      "number": "421",
+      "stage": "VI",
+      "attribute": "Unknown",
+      "image_url": "",
+      "evolvesTo": [
+        "Armagemon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1632.jpg"
+      ],
+      "evolvesFrom": [
+        "Nanomon",
+        "Infermon"
+      ]
+    },
+    {
+      "name": "Rapidmon Armor",
+      "number": "422",
+      "stage": "Golden Armor",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1751.jpg"
+      ],
+      "evolvesFrom": [
+        "Terriermon"
+      ]
+    },
+    {
+      "name": "Magnamon",
+      "number": "423",
+      "stage": "Golden Armor",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1382.jpg"
+      ],
+      "evolvesFrom": [
+        "V-Mon"
+      ]
+    },
+    {
+      "name": "Kaiser Greymon",
+      "number": "424",
+      "stage": "Transcendent Hybrid",
+      "attribute": "Variable",
+      "image_url": "",
+      "evolvesTo": [
+        "Susanoomon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1677.jpg"
+      ],
+      "evolvesFrom": [
+        "Aldamon"
+      ]
+    },
+    {
+      "name": "Magna Garurumon",
+      "number": "425",
+      "stage": "Transcendent Hybrid",
+      "attribute": "Variable",
+      "image_url": "",
+      "evolvesTo": [
+        "Susanoomon",
+        "Magna Garurumon: Separation",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1678.jpg"
+      ],
+      "evolvesFrom": [
+        "Beowolfmon",
+        "Magna Garurumon: Separation"
+      ]
+    },
+    {
+      "name": "Magna Garurumon: Separation",
+      "number": "426",
+      "stage": "Transcendent Hybrid",
+      "attribute": "Variable",
+      "image_url": "",
+      "evolvesTo": [
+        "Magna Garurumon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1675.jpg"
+      ],
+      "evolvesFrom": [
+        "Magna Garurumon"
+      ]
+    },
+    {
+      "name": "Alphamon: Ouryuken",
+      "number": "427",
+      "stage": "VI+",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1766.jpg"
+      ],
+      "evolvesFrom": []
+    },
+    {
+      "name": "Enbarrmon Craniummon",
+      "number": "428",
+      "stage": "VI+",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1494.jpg"
+      ],
+      "evolvesFrom": [
+        "Enbarrmon",
+        "Craniummon"
+      ]
+    },
+    {
+      "name": "Imperialdramon: Paladin Mode",
+      "number": "429",
+      "stage": "VI+",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1420.jpg"
+      ],
+      "evolvesFrom": [
+        "Imperialdramon: Dragon Mode",
+        "Imperialdramon: Fighter Mode"
+      ]
+    },
+    {
+      "name": "Omegamon",
+      "number": "430",
+      "stage": "VI+",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Omegamon Zwart",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1088.jpg"
+      ],
+      "evolvesFrom": [
+        "War Greymon",
+        "Metal Garurumon",
+        "Omegamon Zwart"
+      ]
+    },
+    {
+      "name": "Omegamon Zwart",
+      "number": "431",
+      "stage": "VI+",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "Omegamon",
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1757.jpg"
+      ],
+      "evolvesFrom": [
+        "Omegamon"
+      ]
+    },
+    {
+      "name": "Chaosmon",
+      "number": "432",
+      "stage": "VI+",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1772.jpg"
+      ],
+      "evolvesFrom": [
+        "Bancho Leomon",
+        "Darkdramon"
+      ]
+    },
+    {
+      "name": "Chaosmon: Valdur Arm",
+      "number": "433",
+      "stage": "VI+",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1118.jpg"
+      ],
+      "evolvesFrom": [
+        "Valdurmon",
+        "Bancho Leomon"
+      ]
+    },
+    {
+      "name": "Grace Novamon",
+      "number": "434",
+      "stage": "VI+",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1604.jpg"
+      ],
+      "evolvesFrom": [
+        "Apollomon",
+        "Dianamon"
+      ]
+    },
+    {
+      "name": "Shine Greymon: Burst Mode",
+      "number": "435",
+      "stage": "VI+",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1776.jpg"
+      ],
+      "evolvesFrom": [
+        "Shine Greymon"
+      ]
+    },
+    {
+      "name": "Susanoomon",
+      "number": "436",
+      "stage": "VI+",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1104.jpg"
+      ],
+      "evolvesFrom": [
+        "Kaiser Greymon",
+        "Magna Garurumon"
+      ]
+    },
+    {
+      "name": "Jupitermon: Wrath Mode",
+      "number": "437",
+      "stage": "VI+",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1169.jpg"
+      ],
+      "evolvesFrom": [
+        "Jupitermon"
+      ]
+    },
+    {
+      "name": "Ravmon: Burst Mode",
+      "number": "438",
+      "stage": "VI+",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1778.jpg"
+      ],
+      "evolvesFrom": [
+        "Ravmon"
+      ]
+    },
+    {
+      "name": "Examon",
+      "number": "439",
+      "stage": "VI+",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1215.jpg"
+      ],
+      "evolvesFrom": [
+        "Slayerdramon",
+        "Breakdramon"
+      ]
+    },
+    {
+      "name": "Mirage Gaogamon: Burst Mode",
+      "number": "440",
+      "stage": "VI+",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1777.jpg"
+      ],
+      "evolvesFrom": [
+        "Mirage Gaogamon"
+      ]
+    },
+    {
+      "name": "Rosemon: Burst Mode",
+      "number": "441",
+      "stage": "VI+",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1779.jpg"
+      ],
+      "evolvesFrom": [
+        "Rosemon"
+      ]
+    },
+    {
+      "name": "Skull Baluchimon Titamon",
+      "number": "442",
+      "stage": "VI+",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1915.jpg"
+      ],
+      "evolvesFrom": [
+        "Skull Baluchimon",
+        "Titamon"
+      ]
+    },
+    {
+      "name": "Dukemon: Crimson Mode",
+      "number": "443",
+      "stage": "VI+",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1105.jpg"
+      ],
+      "evolvesFrom": [
+        "Dukemon"
+      ]
+    },
+    {
+      "name": "Beelzebumon: Blast Mode",
+      "number": "444",
+      "stage": "VI+",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1775.jpg"
+      ],
+      "evolvesFrom": [
+        "Beelzebumon"
+      ]
+    },
+    {
+      "name": "Belphemon: Rage Mode",
+      "number": "445",
+      "stage": "VI+",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1040.jpg"
+      ],
+      "evolvesFrom": [
+        "Belphemon: Sleep Mode"
+      ]
+    },
+    {
+      "name": "Mervamon",
+      "number": "446",
+      "stage": "VI+",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1181.jpg"
+      ],
+      "evolvesFrom": [
+        "Minervamon"
+      ]
+    },
+    {
+      "name": "Lucemon: Satan Mode",
+      "number": "447",
+      "stage": "VI+",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1435.jpg"
+      ],
+      "evolvesFrom": [
+        "Lucemon: Falldown Mode"
+      ]
+    },
+    {
+      "name": "Armagemon",
+      "number": "448",
+      "stage": "VI+",
+      "attribute": "Unknown",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1106.jpg"
+      ],
+      "evolvesFrom": [
+        "Diablomon"
+      ]
+    },
+    {
+      "name": "Agumon -Yuki No Kizuna-",
+      "number": "449",
+      "stage": "VI+",
+      "attribute": "Unknown",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1489.jpg"
+      ],
+      "evolvesFrom": [
+        "Agumon"
+      ]
+    },
+    {
+      "name": "Apocalymon",
+      "number": "450",
+      "stage": "VI+",
+      "attribute": "Unknown",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1328.jpg"
+      ],
+      "evolvesFrom": [
+        "Piemon"
+      ]
+    },
+    {
+      "name": "Gabumon -Yujo No Kizuna-",
+      "number": "451",
+      "stage": "VI+",
+      "attribute": "Unknown",
+      "image_url": "",
+      "evolvesTo": [
+        "humulos.com",
+        "digimon",
+        "images",
+        "art",
+        "ts",
+        "ui_chara_icon_1490.jpg"
+      ],
+      "evolvesFrom": [
+        "Gabumon"
+      ]
+    }
+  ]
+}

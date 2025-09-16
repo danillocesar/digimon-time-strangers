@@ -1,0 +1,153 @@
+{
+  "meta": {
+    "source_file": "exemplo-dados.json",
+    "sheet": "Digimon",
+    "generated_at": "2025-01-15T12:00:00"
+  },
+  "digimons": [
+    {
+      "name": "Botamon",
+      "number": "000",
+      "stage": "Fresh",
+      "attribute": "Free",
+      "image_url": "https://wikimon.net/images/thumb/4/4a/Botamon.jpg/200px-Botamon.jpg",
+      "evolvesTo": ["Koromon"],
+      "evolvesFrom": []
+    },
+    {
+      "name": "Koromon",
+      "number": "002",
+      "stage": "In-Training",
+      "attribute": "Free",
+      "image_url": "https://wikimon.net/images/thumb/5/5a/Koromon.jpg/200px-Koromon.jpg",
+      "evolvesTo": ["Agumon", "Tsunomon"],
+      "evolvesFrom": ["Botamon"]
+    },
+    {
+      "name": "Agumon",
+      "number": "001",
+      "stage": "Rookie",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": ["Greymon", "Tyrannomon"],
+      "evolvesFrom": ["Koromon"]
+    },
+    {
+      "name": "Tsunomon",
+      "number": "009",
+      "stage": "In-Training",
+      "attribute": "Free",
+      "image_url": "",
+      "evolvesTo": ["Gabumon"],
+      "evolvesFrom": ["Koromon"]
+    },
+    {
+      "name": "Gabumon",
+      "number": "010",
+      "stage": "Rookie",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": ["Garurumon"],
+      "evolvesFrom": ["Tsunomon"]
+    },
+    {
+      "name": "Greymon",
+      "number": "003",
+      "stage": "Champion",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": ["MetalGreymon", "SkullGreymon"],
+      "evolvesFrom": ["Agumon"]
+    },
+    {
+      "name": "Garurumon",
+      "number": "011",
+      "stage": "Champion",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": ["WereGarurumon"],
+      "evolvesFrom": ["Gabumon"]
+    },
+    {
+      "name": "MetalGreymon",
+      "number": "004",
+      "stage": "Ultimate",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": ["WarGreymon"],
+      "evolvesFrom": ["Greymon"]
+    },
+    {
+      "name": "WereGarurumon",
+      "number": "012",
+      "stage": "Ultimate",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": ["MetalGarurumon"],
+      "evolvesFrom": ["Garurumon"]
+    },
+    {
+      "name": "WarGreymon",
+      "number": "005",
+      "stage": "Mega",
+      "attribute": "Vaccine",
+      "image_url": "",
+      "evolvesTo": [],
+      "evolvesFrom": ["MetalGreymon"]
+    },
+    {
+      "name": "MetalGarurumon",
+      "number": "013",
+      "stage": "Mega",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [],
+      "evolvesFrom": ["WereGarurumon"]
+    },
+    {
+      "name": "Tyrannomon",
+      "number": "006",
+      "stage": "Champion",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": ["MasterTyrannomon"],
+      "evolvesFrom": ["Agumon"]
+    },
+    {
+      "name": "MasterTyrannomon",
+      "number": "007",
+      "stage": "Ultimate",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": ["RustTyrannomon"],
+      "evolvesFrom": ["Tyrannomon"]
+    },
+    {
+      "name": "RustTyrannomon",
+      "number": "008",
+      "stage": "Mega",
+      "attribute": "Data",
+      "image_url": "",
+      "evolvesTo": [],
+      "evolvesFrom": ["MasterTyrannomon"]
+    },
+    {
+      "name": "SkullGreymon",
+      "number": "014",
+      "stage": "Ultimate",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": ["SkullSatamon"],
+      "evolvesFrom": ["Greymon"]
+    },
+    {
+      "name": "SkullSatamon",
+      "number": "015",
+      "stage": "Mega",
+      "attribute": "Virus",
+      "image_url": "",
+      "evolvesTo": [],
+      "evolvesFrom": ["SkullGreymon"]
+    }
+  ]
+}

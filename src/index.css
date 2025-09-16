@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-digimon-dark text-white min-h-screen;
+  }
+  
+  * {
+    @apply scroll-smooth;
+  }
+}
+
+@layer components {
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-2xl hover:shadow-digimon-purple/20 hover:-translate-y-1;
+  }
+  
+  .chip {
+    @apply px-3 py-1 rounded-full text-xs font-medium;
+  }
+  
+  .chip-stage {
+    @apply bg-gradient-to-r from-digimon-purple to-digimon-pink text-white;
+  }
+  
+  .chip-attribute {
+    @apply bg-gradient-to-r from-digimon-blue to-cyan-400 text-white;
+  }
+  
+  .chip-number {
+    @apply bg-gray-700 text-gray-200;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-digimon-purple to-digimon-pink text-white px-4 py-2 rounded-lg font-medium transition-all duration-300 hover:shadow-lg hover:shadow-digimon-purple/30;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-700 text-gray-200 px-4 py-2 rounded-lg font-medium transition-all duration-300 hover:bg-gray-600;
+  }
+}

@@ -1,0 +1,709 @@
+{
+  "timestamp": "2025-09-16T01:11:17.475Z",
+  "totalUrls": 140,
+  "successCount": 0,
+  "errorCount": 140,
+  "downloadedFiles": [],
+  "urls": [
+    {
+      "name": "Agumon",
+      "url": "https://wikimon.net/images/thumb/1/1e/Agumon.jpg/200px-Agumon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Greymon",
+      "url": "https://wikimon.net/images/thumb/2/2a/Greymon.jpg/200px-Greymon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "War Greymon",
+      "url": "https://wikimon.net/images/thumb/8/8a/War_Greymon.jpg/200px-War_Greymon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Metal Garurumon",
+      "url": "https://wikimon.net/images/thumb/9/9b/Metal_Garurumon.jpg/200px-Metal_Garurumon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Omegamon",
+      "url": "https://wikimon.net/images/thumb/0/0a/Omegamon.jpg/200px-Omegamon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Seraphimon",
+      "url": "https://wikimon.net/images/thumb/5/5a/Seraphimon.jpg/200px-Seraphimon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Magna Garurumon",
+      "url": "https://wikimon.net/images/thumb/6/6b/Magna_Garurumon.jpg/200px-Magna_Garurumon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Shine Greymon",
+      "url": "https://wikimon.net/images/thumb/7/7c/Shine_Greymon.jpg/200px-Shine_Greymon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Rosemon",
+      "url": "https://wikimon.net/images/thumb/8/8d/Rosemon.jpg/200px-Rosemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Mirage Gaogamon",
+      "url": "https://wikimon.net/images/thumb/9/9e/Mirage_Gaogamon.jpg/200px-Mirage_Gaogamon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Ravmon",
+      "url": "https://wikimon.net/images/thumb/a/af/Ravmon.jpg/200px-Ravmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Alphamon",
+      "url": "https://wikimon.net/images/thumb/b/b0/Alphamon.jpg/200px-Alphamon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Ulforce V-Dramon",
+      "url": "https://wikimon.net/images/thumb/c/c1/Ulforce_V-Dramon.jpg/200px-Ulforce_V-Dramon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Valdurmon",
+      "url": "https://wikimon.net/images/thumb/d/d2/Valdurmon.jpg/200px-Valdurmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Venusmon",
+      "url": "https://wikimon.net/images/thumb/e/e3/Venusmon.jpg/200px-Venusmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Ouryumon",
+      "url": "https://wikimon.net/images/thumb/f/f4/Ouryumon.jpg/200px-Ouryumon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Ofanimon",
+      "url": "https://wikimon.net/images/thumb/0/01/Ofanimon.jpg/200px-Ofanimon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Clavis Angemon",
+      "url": "https://wikimon.net/images/thumb/1/12/Clavis_Angemon.jpg/200px-Clavis_Angemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Craniummon",
+      "url": "https://wikimon.net/images/thumb/2/23/Craniummon.jpg/200px-Craniummon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Crossmon",
+      "url": "https://wikimon.net/images/thumb/3/34/Crossmon.jpg/200px-Crossmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Chronomon",
+      "url": "https://wikimon.net/images/thumb/4/45/Chronomon.jpg/200px-Chronomon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Cherubimon (Vice)",
+      "url": "https://wikimon.net/images/thumb/5/56/Cherubimon_Vice.jpg/200px-Cherubimon_Vice.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Cherubimon (Virtue)",
+      "url": "https://wikimon.net/images/thumb/6/67/Cherubimon_Virtue.jpg/200px-Cherubimon_Virtue.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Goddramon",
+      "url": "https://wikimon.net/images/thumb/7/78/Goddramon.jpg/200px-Goddramon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Justimon",
+      "url": "https://wikimon.net/images/thumb/8/89/Justimon.jpg/200px-Justimon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Skull Mammon",
+      "url": "https://wikimon.net/images/thumb/9/9a/Skull_Mammon.jpg/200px-Skull_Mammon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Slash Angemon",
+      "url": "https://wikimon.net/images/thumb/a/ab/Slash_Angemon.jpg/200px-Slash_Angemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Sleipmon",
+      "url": "https://wikimon.net/images/thumb/b/bc/Sleipmon.jpg/200px-Sleipmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Slayerdramon",
+      "url": "https://wikimon.net/images/thumb/c/cd/Slayerdramon.jpg/200px-Slayerdramon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Saint Galgomon",
+      "url": "https://wikimon.net/images/thumb/d/de/Saint_Galgomon.jpg/200px-Saint_Galgomon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Durandamon",
+      "url": "https://wikimon.net/images/thumb/e/ef/Durandamon.jpg/200px-Durandamon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Neptunemon",
+      "url": "https://wikimon.net/images/thumb/f/f0/Neptunemon.jpg/200px-Neptunemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Hi Andromon",
+      "url": "https://wikimon.net/images/thumb/0/01/Hi_Andromon.jpg/200px-Hi_Andromon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Bancho Leomon",
+      "url": "https://wikimon.net/images/thumb/1/12/Bancho_Leomon.jpg/200px-Bancho_Leomon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Herakle Kabuterimon",
+      "url": "https://wikimon.net/images/thumb/2/23/Herakle_Kabuterimon.jpg/200px-Herakle_Kabuterimon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Hououmon",
+      "url": "https://wikimon.net/images/thumb/3/34/Hououmon.jpg/200px-Hououmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Holydramon",
+      "url": "https://wikimon.net/images/thumb/4/45/Holydramon.jpg/200px-Holydramon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Mastemon",
+      "url": "https://wikimon.net/images/thumb/5/56/Mastemon.jpg/200px-Mastemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Marin Angemon",
+      "url": "https://wikimon.net/images/thumb/6/67/Marin_Angemon.jpg/200px-Marin_Angemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Marsmon",
+      "url": "https://wikimon.net/images/thumb/7/78/Marsmon.jpg/200px-Marsmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Jupitermon",
+      "url": "https://wikimon.net/images/thumb/8/89/Jupitermon.jpg/200px-Jupitermon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Ultimate Brachiomon",
+      "url": "https://wikimon.net/images/thumb/9/9a/Ultimate_Brachiomon.jpg/200px-Ultimate_Brachiomon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Vulcanusmon",
+      "url": "https://wikimon.net/images/thumb/a/ab/Vulcanusmon.jpg/200px-Vulcanusmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Gankoomon",
+      "url": "https://wikimon.net/images/thumb/b/bc/Gankoomon.jpg/200px-Gankoomon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Kuzuhamon",
+      "url": "https://wikimon.net/images/thumb/c/cd/Kuzuhamon.jpg/200px-Kuzuhamon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Grand Locomon",
+      "url": "https://wikimon.net/images/thumb/d/de/Grand_Locomon.jpg/200px-Grand_Locomon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Griffomon",
+      "url": "https://wikimon.net/images/thumb/e/ef/Griffomon.jpg/200px-Griffomon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Ceresmon",
+      "url": "https://wikimon.net/images/thumb/f/f0/Ceresmon.jpg/200px-Ceresmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Ceresmon Medium",
+      "url": "https://wikimon.net/images/thumb/0/01/Ceresmon_Medium.jpg/200px-Ceresmon_Medium.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Saber Leomon",
+      "url": "https://wikimon.net/images/thumb/1/12/Saber_Leomon.jpg/200px-Saber_Leomon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Sakuyamon",
+      "url": "https://wikimon.net/images/thumb/2/23/Sakuyamon.jpg/200px-Sakuyamon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Jesmon",
+      "url": "https://wikimon.net/images/thumb/3/34/Jesmon.jpg/200px-Jesmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Jumbo Gamemon",
+      "url": "https://wikimon.net/images/thumb/4/45/Jumbo_Gamemon.jpg/200px-Jumbo_Gamemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Dianamon",
+      "url": "https://wikimon.net/images/thumb/5/56/Dianamon.jpg/200px-Dianamon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Dynasmon",
+      "url": "https://wikimon.net/images/thumb/6/67/Dynasmon.jpg/200px-Dynasmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Duftmon",
+      "url": "https://wikimon.net/images/thumb/7/78/Duftmon.jpg/200px-Duftmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Duftmon: Leopard Mode",
+      "url": "https://wikimon.net/images/thumb/8/89/Duftmon_Leopard_Mode.jpg/200px-Duftmon_Leopard_Mode.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Dorugoramon",
+      "url": "https://wikimon.net/images/thumb/9/9a/Dorugoramon.jpg/200px-Dorugoramon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Pile Volcamon",
+      "url": "https://wikimon.net/images/thumb/a/ab/Pile_Volcamon.jpg/200px-Pile_Volcamon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Plesiomon",
+      "url": "https://wikimon.net/images/thumb/b/bc/Plesiomon.jpg/200px-Plesiomon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Boltmon",
+      "url": "https://wikimon.net/images/thumb/c/cd/Boltmon.jpg/200px-Boltmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Metal Seadramon",
+      "url": "https://wikimon.net/images/thumb/d/de/Metal_Seadramon.jpg/200px-Metal_Seadramon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Medieval Dukemon",
+      "url": "https://wikimon.net/images/thumb/e/ef/Medieval_Dukemon.jpg/200px-Medieval_Dukemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Lotusmon",
+      "url": "https://wikimon.net/images/thumb/f/f0/Lotusmon.jpg/200px-Lotusmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Avenge Kidmon",
+      "url": "https://wikimon.net/images/thumb/0/01/Avenge_Kidmon.jpg/200px-Avenge_Kidmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Ebemon",
+      "url": "https://wikimon.net/images/thumb/1/12/Ebemon.jpg/200px-Ebemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Venom Vamdemon",
+      "url": "https://wikimon.net/images/thumb/2/23/Venom_Vamdemon.jpg/200px-Venom_Vamdemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Ancient Wisemon",
+      "url": "https://wikimon.net/images/thumb/3/34/Ancient_Wisemon.jpg/200px-Ancient_Wisemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Gaioumon",
+      "url": "https://wikimon.net/images/thumb/4/45/Gaioumon.jpg/200px-Gaioumon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Chaos Dukemon",
+      "url": "https://wikimon.net/images/thumb/5/56/Chaos_Dukemon.jpg/200px-Chaos_Dukemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Callismon",
+      "url": "https://wikimon.net/images/thumb/6/67/Callismon.jpg/200px-Callismon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Gundramon",
+      "url": "https://wikimon.net/images/thumb/7/78/Gundramon.jpg/200px-Gundramon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "King Etemon",
+      "url": "https://wikimon.net/images/thumb/8/89/King_Etemon.jpg/200px-King_Etemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Grand Dracumon",
+      "url": "https://wikimon.net/images/thumb/9/9a/Grand_Dracumon.jpg/200px-Grand_Dracumon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Chronomon Destroy",
+      "url": "https://wikimon.net/images/thumb/a/ab/Chronomon_Destroy.jpg/200px-Chronomon_Destroy.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Zanbamon",
+      "url": "https://wikimon.net/images/thumb/b/bc/Zanbamon.jpg/200px-Zanbamon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Undead Plutomon",
+      "url": "https://wikimon.net/images/thumb/c/cd/Undead_Plutomon.jpg/200px-Undead_Plutomon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Darkdramon",
+      "url": "https://wikimon.net/images/thumb/d/de/Darkdramon.jpg/200px-Darkdramon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Tiger Vespamon",
+      "url": "https://wikimon.net/images/thumb/e/ef/Tiger_Vespamon.jpg/200px-Tiger_Vespamon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Titamon",
+      "url": "https://wikimon.net/images/thumb/f/f0/Titamon.jpg/200px-Titamon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Tyrant Kabuterimon",
+      "url": "https://wikimon.net/images/thumb/0/01/Tyrant_Kabuterimon.jpg/200px-Tyrant_Kabuterimon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Demon",
+      "url": "https://wikimon.net/images/thumb/1/12/Demon.jpg/200px-Demon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Dukemon",
+      "url": "https://wikimon.net/images/thumb/2/23/Dukemon.jpg/200px-Dukemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Bacchusmon",
+      "url": "https://wikimon.net/images/thumb/3/34/Bacchusmon.jpg/200px-Bacchusmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Bacchusmon Drunk",
+      "url": "https://wikimon.net/images/thumb/4/45/Bacchusmon_Drunk.jpg/200px-Bacchusmon_Drunk.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Barbamon",
+      "url": "https://wikimon.net/images/thumb/5/56/Barbamon.jpg/200px-Barbamon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Piemon",
+      "url": "https://wikimon.net/images/thumb/6/67/Piemon.jpg/200px-Piemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Pinochimon",
+      "url": "https://wikimon.net/images/thumb/7/78/Pinochimon.jpg/200px-Pinochimon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Pharaohmon",
+      "url": "https://wikimon.net/images/thumb/8/89/Pharaohmon.jpg/200px-Pharaohmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Pukumon",
+      "url": "https://wikimon.net/images/thumb/9/9a/Pukumon.jpg/200px-Pukumon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Platinum Numemon",
+      "url": "https://wikimon.net/images/thumb/a/ab/Platinum_Numemon.jpg/200px-Platinum_Numemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Plutomon",
+      "url": "https://wikimon.net/images/thumb/b/bc/Plutomon.jpg/200px-Plutomon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Breakdramon",
+      "url": "https://wikimon.net/images/thumb/c/cd/Breakdramon.jpg/200px-Breakdramon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Belial Vamdemon",
+      "url": "https://wikimon.net/images/thumb/d/de/Belial_Vamdemon.jpg/200px-Belial_Vamdemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Beel Starmon",
+      "url": "https://wikimon.net/images/thumb/e/ef/Beel_Starmon.jpg/200px-Beel_Starmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Beelzebumon",
+      "url": "https://wikimon.net/images/thumb/f/f0/Beelzebumon.jpg/200px-Beelzebumon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Belphemon: Sleep Mode",
+      "url": "https://wikimon.net/images/thumb/0/01/Belphemon_Sleep_Mode.jpg/200px-Belphemon_Sleep_Mode.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Magna Kidmon",
+      "url": "https://wikimon.net/images/thumb/1/12/Magna_Kidmon.jpg/200px-Magna_Kidmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Millenniumon",
+      "url": "https://wikimon.net/images/thumb/2/23/Millenniumon.jpg/200px-Millenniumon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Mugendramon",
+      "url": "https://wikimon.net/images/thumb/3/34/Mugendramon.jpg/200px-Mugendramon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Megidramon",
+      "url": "https://wikimon.net/images/thumb/4/45/Megidramon.jpg/200px-Megidramon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Metal Etemon",
+      "url": "https://wikimon.net/images/thumb/5/56/Metal_Etemon.jpg/200px-Metal_Etemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Mercurymon",
+      "url": "https://wikimon.net/images/thumb/6/67/Mercurymon.jpg/200px-Mercurymon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Junomon",
+      "url": "https://wikimon.net/images/thumb/7/78/Junomon.jpg/200px-Junomon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Junomon: Hysteric Mode",
+      "url": "https://wikimon.net/images/thumb/8/89/Junomon_Hysteric_Mode.jpg/200px-Junomon_Hysteric_Mode.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Rust Tyranomon",
+      "url": "https://wikimon.net/images/thumb/9/9a/Rust_Tyranomon.jpg/200px-Rust_Tyranomon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Leviamon",
+      "url": "https://wikimon.net/images/thumb/a/ab/Leviamon.jpg/200px-Leviamon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Lilithmon",
+      "url": "https://wikimon.net/images/thumb/b/bc/Lilithmon.jpg/200px-Lilithmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Lord Knightmon",
+      "url": "https://wikimon.net/images/thumb/c/cd/Lord_Knightmon.jpg/200px-Lord_Knightmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Imperialdramon: Dragon Mode",
+      "url": "https://wikimon.net/images/thumb/d/de/Imperialdramon_Dragon_Mode.jpg/200px-Imperialdramon_Dragon_Mode.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Imperialdramon: Fighter Mode",
+      "url": "https://wikimon.net/images/thumb/e/ef/Imperialdramon_Fighter_Mode.jpg/200px-Imperialdramon_Fighter_Mode.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Vikemon",
+      "url": "https://wikimon.net/images/thumb/f/f0/Vikemon.jpg/200px-Vikemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Valkyrimon",
+      "url": "https://wikimon.net/images/thumb/0/01/Valkyrimon.jpg/200px-Valkyrimon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Gran Kuwagamon",
+      "url": "https://wikimon.net/images/thumb/1/12/Gran_Kuwagamon.jpg/200px-Gran_Kuwagamon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Diablomon",
+      "url": "https://wikimon.net/images/thumb/2/23/Diablomon.jpg/200px-Diablomon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Kaiser Greymon",
+      "url": "https://wikimon.net/images/thumb/3/34/Kaiser_Greymon.jpg/200px-Kaiser_Greymon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Magna Garurumon: Separation",
+      "url": "https://wikimon.net/images/thumb/4/45/Magna_Garurumon_Separation.jpg/200px-Magna_Garurumon_Separation.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Alphamon: Ouryuken",
+      "url": "https://wikimon.net/images/thumb/5/56/Alphamon_Ouryuken.jpg/200px-Alphamon_Ouryuken.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Enbarrmon Craniummon",
+      "url": "https://wikimon.net/images/thumb/6/67/Enbarrmon_Craniummon.jpg/200px-Enbarrmon_Craniummon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Imperialdramon: Paladin Mode",
+      "url": "https://wikimon.net/images/thumb/7/78/Imperialdramon_Paladin_Mode.jpg/200px-Imperialdramon_Paladin_Mode.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Omegamon Zwart",
+      "url": "https://wikimon.net/images/thumb/8/89/Omegamon_Zwart.jpg/200px-Omegamon_Zwart.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Chaosmon",
+      "url": "https://wikimon.net/images/thumb/9/9a/Chaosmon.jpg/200px-Chaosmon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Chaosmon: Valdur Arm",
+      "url": "https://wikimon.net/images/thumb/a/ab/Chaosmon_Valdur_Arm.jpg/200px-Chaosmon_Valdur_Arm.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Grace Novamon",
+      "url": "https://wikimon.net/images/thumb/b/bc/Grace_Novamon.jpg/200px-Grace_Novamon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Shine Greymon: Burst Mode",
+      "url": "https://wikimon.net/images/thumb/c/cd/Shine_Greymon_Burst_Mode.jpg/200px-Shine_Greymon_Burst_Mode.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Susanoomon",
+      "url": "https://wikimon.net/images/thumb/d/de/Susanoomon.jpg/200px-Susanoomon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Jupitermon: Wrath Mode",
+      "url": "https://wikimon.net/images/thumb/e/ef/Jupitermon_Wrath_Mode.jpg/200px-Jupitermon_Wrath_Mode.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Ravmon: Burst Mode",
+      "url": "https://wikimon.net/images/thumb/f/f0/Ravmon_Burst_Mode.jpg/200px-Ravmon_Burst_Mode.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Examon",
+      "url": "https://wikimon.net/images/thumb/0/01/Examon.jpg/200px-Examon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Mirage Gaogamon: Burst Mode",
+      "url": "https://wikimon.net/images/thumb/1/12/Mirage_Gaogamon_Burst_Mode.jpg/200px-Mirage_Gaogamon_Burst_Mode.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Rosemon: Burst Mode",
+      "url": "https://wikimon.net/images/thumb/2/23/Rosemon_Burst_Mode.jpg/200px-Rosemon_Burst_Mode.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Skull Baluchimon Titamon",
+      "url": "https://wikimon.net/images/thumb/3/34/Skull_Baluchimon_Titamon.jpg/200px-Skull_Baluchimon_Titamon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Dukemon: Crimson Mode",
+      "url": "https://wikimon.net/images/thumb/4/45/Dukemon_Crimson_Mode.jpg/200px-Dukemon_Crimson_Mode.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Beelzebumon: Blast Mode",
+      "url": "https://wikimon.net/images/thumb/5/56/Beelzebumon_Blast_Mode.jpg/200px-Beelzebumon_Blast_Mode.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Belphemon: Rage Mode",
+      "url": "https://wikimon.net/images/thumb/6/67/Belphemon_Rage_Mode.jpg/200px-Belphemon_Rage_Mode.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Mervamon",
+      "url": "https://wikimon.net/images/thumb/7/78/Mervamon.jpg/200px-Mervamon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Lucemon: Satan Mode",
+      "url": "https://wikimon.net/images/thumb/8/89/Lucemon_Satan_Mode.jpg/200px-Lucemon_Satan_Mode.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Armagemon",
+      "url": "https://wikimon.net/images/thumb/9/9a/Armagemon.jpg/200px-Armagemon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Apocalymon",
+      "url": "https://wikimon.net/images/thumb/a/ab/Apocalymon.jpg/200px-Apocalymon.jpg",
+      "source": "wikimon"
+    },
+    {
+      "name": "Gabumon -Yujo No Kizuna-",
+      "url": "https://wikimon.net/images/thumb/b/bc/Gabumon_Yujo_No_Kizuna.jpg/200px-Gabumon_Yujo_No_Kizuna.jpg",
+      "source": "wikimon"
+    }
+  ]
+}
